@@ -406,7 +406,7 @@ trials](docs/experiments.md). The runtime has no third-party dependencies.
 
 ## License
 
-Copyright © 2026 Baudible contributors.
+Copyright © 2026 Trail of Bits.
 
 Baudible's original code and documentation are licensed under the
 [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).

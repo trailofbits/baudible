@@ -2,7 +2,7 @@
 
 Tested on December 16, 2026, on macOS 27.2.1 arm64. The wheel
 `baudible-1.0.0-py3-none-any.whl` has SHA-256
-`cea916346da6a927721fe84e04fedb4bdc9d128709a0992d841ffcb1f120b699`.
+`8711cba11f8147dd11eee27a377cc2441e5d47f691c571446d4ee002749a9096`.
 Its metadata declares Python ≥3.10 and no runtime dependencies.
 The wheel contains the frozen vocabulary, type marker, code, and licenses.
 The source distribution also contains the comparison and generation scripts,
