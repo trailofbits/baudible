@@ -6,6 +6,7 @@ build-backend = "uv_build"
 name = "baudible"
 version = "1.0.0"
 description = "Dictate binary files with English monosyllables and optional Reed–Solomon parity"
+readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT AND CC-BY-SA-4.0 AND BSD-2-Clause"
 license-files = ["LICENSE", "licenses/*"]
@@ -46,3 +47,6 @@ possibly-missing-import = "error"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 filterwarnings = ["error"]
+
+[tool.uv.build-backend]
+source-include = ["docs/**", "scripts/**", "tests/**", "uv.lock"]
