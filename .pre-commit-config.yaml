@@ -1,0 +1,19 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Lint Python
+        language: system
+        entry: uv run --locked --group generation ruff check
+        types: [python]
+      - id: format
+        name: Check Python formatting
+        language: system
+        entry: uv run --locked --group generation ruff format --check
+        types: [python]
+      - id: ty
+        name: Check types
+        language: system
+        entry: uv run --locked --group generation ty check
+        pass_filenames: false
+        always_run: true
