@@ -76,6 +76,7 @@ def measure(directory: Path) -> dict[str, str]:
         print(name, len(words), "fallbacks", len(set(words) - cmu.keys()))
         result[name] = syllables(words, cmu)
     phones = re.findall(r'b"([A-Z0-9 ]+)"', source["voca"])
+    assert len({re.sub("[012]", "", row) for row in phones}) == 3177
     result["voca"] = "".join(str(sum(c.isdigit() for c in p)) for p in phones)
     assert [len(v) for v in result.values()] == [1633, 2048, 256, 2048, 3177]
     return result

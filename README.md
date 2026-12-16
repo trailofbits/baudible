@@ -203,13 +203,13 @@ if the sender's identity matters.
 
 | Situation | Start with | Main tradeoff |
 | --- | --- | --- |
-| An arbitrary file over a live call | Baudible light | One wrong field word per frame, shared list required |
-| A short, fixed-width identifier | Proquints or Q-words with agreed length | Few syllables, arrange verification separately |
+| A file over a call | Baudible light | Repairs one wrong field word per frame |
+| A fixed-width ID | Proquints or adapted Q-words | Few syllables, separate check |
 | A fingerprint with audible position cues | PGP Word List | More syllables, alternating lists |
 | An arbitrary byte string without a word list | Sing-song | Regular sounds, no checksum |
 | A compact written backup with an integrity check | Bytewords | One word per byte plus CRC |
-| A short value without shared software | Hex, decimal, or phonetic spelling | More speech, familiar conventions |
-| A wallet mnemonic or S/KEY value | Its specified scheme | Preserve the mandated dictionary and checks |
+| No shared software | Hex, decimal, phonetic spelling | Familiar but longer |
+| Wallet or S/KEY | Its specified scheme | Keep its dictionary and checks |
 
 ### Alternatives and implementations
 
@@ -223,7 +223,8 @@ if the sender's identity matters.
   and supply a separate check. *Fair* and *fare* both occur.
 * **Proquints.** [Wilkerson's proposal](https://arxiv.org/abs/0901.4016)
   and [reference repository](https://github.com/dsw/proquint) (C, Java,
-  Python, JavaScript, BSD-3-Clause) use 16 consonants and four vowels.
+  Python, JavaScript, repository license BSD-3-Clause) use 16 consonants
+  and four vowels.
   A CVCVC quint carries 16 bits in about two syllables, useful for addresses.
   Bare quints need even byte counts or a length convention. [Python
   multiformats](https://github.com/hashberg-io/multiformats/blob/1ed633b922a7c9e99c485ec59b6efefb84141ff5/multiformats/multibase/raw.py#L227-L324)
@@ -271,7 +272,8 @@ if the sender's identity matters.
 * **Voca.** [Voca](https://github.com/nickspiker/voca) (Rust, MIT) gives
   integers pronounceable names. FULL has 3,177 words (11.63 bits/word)
   and VOICE has 510 (8.99). The mean syllable counts in its pronunciations
-  are 2.53 and 2.25 respectively. Numeric conversion loses leading zero
+  are 2.53 and 2.25 respectively. We found no duplicates after removing
+  stress from its supplied phones. Numeric conversion loses leading zero
   bytes without a separate width. Neither alphabet adds a checksum.
   Optional fuzzy matches cannot guarantee recovery.
 * **Bytewords.** [BCR-2020-012](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2020-012-bytewords.md)
@@ -399,6 +401,7 @@ ty check
 pytest -q
 ```
 
-The original code is [MIT licensed](LICENSE). The vocabulary and its
+See [wheel validation and timings](docs/acceptance.md) and [proposed human
+trials](docs/experiments.md). The original code is [MIT licensed](LICENSE). The vocabulary and its
 records have [separate redistribution and attribution terms](licenses/DATA.md).
 The runtime has no third-party dependencies.
