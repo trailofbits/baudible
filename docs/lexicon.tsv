@@ -1,0 +1,2501 @@
+index	word	phones	zipf_x100
+0	act	AE K T	530
+1	adds	AE D Z	438
+2	aimed	EY M D	425
+3	aims	EY M Z	421
+4	aired	EH R D	385
+5	angst	AA NG K S T	326
+6	ant	AE N T	386
+7	ants	AE N T S	372
+8	apes	EY P S	345
+9	apps	AE P S	435
+10	arc	AA R K	421
+11	arch	AA R CH	402
+12	arched	AA R CH T	324
+13	arm	AA R M	473
+14	armed	AA R M D	459
+15	arms	AA R M Z	482
+16	art	AA R T	529
+17	arts	AA R T S	470
+18	ask	AE S K	534
+19	asks	AE S K S	444
+20	babe	B EY B	411
+21	babes	B EY B Z	339
+22	back	B AE K	604
+23	backed	B AE K T	426
+24	bad	B AE D	553
+25	badge	B AE JH	402
+26	bag	B AE G	479
+27	bags	B AE G Z	443
+28	baked	B EY K T	392
+29	ball	B AO L	504
+30	balls	B AO L Z	452
+31	ban	B AE N	455
+32	band	B AE N D	492
+33	bands	B AE N D Z	437
+34	bang	B AE NG	432
+35	banged	B AE NG D	342
+36	bangs	B AE NG Z	345
+37	banks	B AE NG K S	469
+38	bar	B AA R	494
+39	barbed	B AA R B D	327
+40	barge	B AA R JH	350
+41	bark	B AA R K	385
+42	barn	B AA R N	399
+43	barns	B AA R N Z	314
+44	bars	B AA R Z	445
+45	base	B EY S	505
+46	based	B EY S T	551
+47	bath	B AE TH	444
+48	bathed	B EY DH D	313
+49	baths	B AE TH S	367
+50	bats	B AE T S	382
+51	beach	B IY CH	492
+52	beam	B IY M	414
+53	beams	B IY M Z	376
+54	beans	B IY N Z	414
+55	bear	B EH R	471
+56	beard	B IH R D	407
+57	bears	B EH R Z	434
+58	beast	B IY S T	429
+59	beasts	B IY S T S	370
+60	beat	B IY T	501
+61	beats	B IY T S	422
+62	bed	B EH D	507
+63	beds	B EH D Z	417
+64	beef	B IY F	429
+65	beer	B IH R	470
+66	beg	B EH G	405
+67	begged	B EH G D	358
+68	beige	B EY ZH	330
+69	bell	B EH L	459
+70	belt	B EH L T	442
+71	belts	B EH L T S	374
+72	bench	B EH N CH	439
+73	bent	B EH N T	399
+74	best	B EH S T	584
+75	bids	B IH D Z	387
+76	big	B IH G	567
+77	bike	B AY K	453
+78	bikes	B AY K S	389
+79	bill	B IH L	515
+80	bills	B IH L Z	452
+81	binge	B IH N JH	360
+82	bird	B ER D	463
+83	birds	B ER D Z	460
+84	birth	B ER TH	477
+85	births	B ER TH S	364
+86	bit	B IH T	537
+87	bits	B IH T S	418
+88	blade	B L EY D	419
+89	blades	B L EY D Z	387
+90	blame	B L EY M	463
+91	blamed	B L EY M D	390
+92	blast	B L AE S T	432
+93	blasts	B L AE S T S	349
+94	blaze	B L EY Z	369
+95	bleach	B L IY CH	351
+96	bleak	B L IY K	343
+97	bleed	B L IY D	372
+98	blend	B L EH N D	395
+99	blends	B L EH N D Z	334
+100	bless	B L EH S	417
+101	blind	B L AY N D	452
+102	blinds	B L AY N D Z	330
+103	bliss	B L IH S	378
+104	blitz	B L IH T S	357
+105	blob	B L AA B	307
+106	block	B L AA K	488
+107	blocked	B L AA K T	431
+108	blocks	B L AA K S	443
+109	blog	B L AO G	473
+110	blogs	B L AO G Z	395
+111	blokes	B L OW K S	306
+112	blond	B L AA N D	355
+113	blood	B L AH D	510
+114	bloom	B L UW M	393
+115	blooms	B L UW M Z	333
+116	blouse	B L AW S	338
+117	blow	B L OW	459
+118	blown	B L OW N	421
+119	blows	B L OW Z	404
+120	blue	B L UW	513
+121	blues	B L UW Z	434
+122	bluff	B L AH F	358
+123	blunt	B L AH N T	390
+124	blur	B L ER	355
+125	blurred	B L ER D	347
+126	blush	B L AH SH	356
+127	board	B AO R D	524
+128	boards	B AO R D Z	431
+129	boat	B OW T	471
+130	boats	B OW T S	425
+131	boiled	B OY L D	368
+132	bold	B OW L D	426
+133	bolt	B OW L T	404
+134	bolts	B OW L T S	362
+135	bombs	B AA M Z	415
+136	bond	B AA N D	459
+137	bonds	B AA N D Z	427
+138	bone	B OW N	447
+139	bones	B OW N Z	432
+140	book	B UH K	543
+141	booked	B UH K T	405
+142	books	B UH K S	515
+143	boom	B UW M	433
+144	boost	B UW S T	441
+145	booth	B UW TH	410
+146	booths	B UW TH S	328
+147	boots	B UW T S	433
+148	born	B AO R N	509
+149	botched	B AA CH T	321
+150	both	B OW TH	579
+151	bounce	B AW N S	402
+152	bounced	B AW N S T	346
+153	bound	B AW N D	446
+154	bounds	B AW N D Z	368
+155	bout	B AW T	405
+156	bowl	B OW L	463
+157	box	B AA K S	504
+158	boxed	B AA K S T	334
+159	boys	B OY Z	503
+160	brag	B R AE G	349
+161	brain	B R EY N	494
+162	brains	B R EY N Z	407
+163	branch	B R AE N CH	458
+164	brand	B R AE N D	483
+165	brands	B R AE N D Z	432
+166	brass	B R AE S	405
+167	brat	B R AE T	345
+168	brave	B R EY V	433
+169	braves	B R EY V Z	356
+170	brawl	B R AO L	353
+171	breach	B R IY CH	413
+172	bread	B R EH D	450
+173	breadth	B R EH D TH	347
+174	break	B R EY K	518
+175	breaks	B R EY K S	446
+176	breast	B R EH S T	435
+177	breasts	B R EH S T S	394
+178	breath	B R EH TH	452
+179	breathe	B R IY DH	426
+180	breed	B R IY D	408
+181	breeds	B R IY D Z	368
+182	breeze	B R IY Z	386
+183	brew	B R UW	364
+184	bribe	B R AY B	350
+185	bribes	B R AY B Z	330
+186	brick	B R IH K	425
+187	bricks	B R IH K S	381
+188	bride	B R AY D	408
+189	bridge	B R IH JH	477
+190	brief	B R IY F	452
+191	briefs	B R IY F S	331
+192	bright	B R AY T	461
+193	bring	B R IH NG	527
+194	brings	B R IH NG Z	461
+195	brisk	B R IH S K	320
+196	broad	B R AO D	453
+197	broke	B R OW K	485
+198	bronze	B R AA N Z	420
+199	brook	B R UH K	374
+200	brooks	B R UH K S	404
+201	broom	B R UW M	342
+202	broth	B R AO TH	339
+203	brought	B R AO T	516
+204	brow	B R AW	355
+205	brown	B R AW N	501
+206	browns	B R AW N Z	386
+207	browse	B R AW Z	359
+208	bruised	B R UW Z D	339
+209	brunch	B R AH N CH	346
+210	brush	B R AH SH	423
+211	brushed	B R AH SH T	357
+212	bucks	B AH K S	419
+213	buds	B AH D Z	363
+214	bug	B AH G	420
+215	bugs	B AH G Z	404
+216	build	B IH L D	504
+217	builds	B IH L D Z	395
+218	built	B IH L T	507
+219	bulb	B AH L B	366
+220	bulbs	B AH L B Z	355
+221	bulge	B AH L JH	324
+222	bulk	B AH L K	419
+223	bull	B UH L	434
+224	bulls	B UH L Z	397
+225	bummed	B AH M D	313
+226	bumped	B AH M P T	349
+227	bumps	B AH M P S	360
+228	bunch	B AH N CH	457
+229	bunk	B AH NG K	345
+230	burn	B ER N	453
+231	burned	B ER N D	431
+232	burns	B ER N Z	424
+233	burnt	B ER N T	403
+234	burst	B ER S T	415
+235	bursts	B ER S T S	350
+236	bus	B AH S	483
+237	bush	B UH SH	449
+238	busts	B AH S T S	317
+239	but	B AH T	663
+240	buys	B AY Z	393
+241	buzz	B AH Z	405
+242	cab	K AE B	395
+243	cage	K EY JH	413
+244	caged	K EY JH D	306
+245	cake	K EY K	453
+246	cakes	K EY K S	385
+247	calf	K AE F	371
+248	call	K AO L	551
+249	called	K AO L D	559
+250	calls	K AO L Z	491
+251	calves	K AE V Z	332
+252	came	K EY M	550
+253	camp	K AE M P	479
+254	camps	K AE M P S	419
+255	cans	K AE N Z	380
+256	cap	K AE P	451
+257	cape	K EY P	430
+258	capped	K AE P T	367
+259	caps	K AE P S	415
+260	car	K AA R	545
+261	cards	K AA R D Z	476
+262	care	K EH R	556
+263	cared	K EH R D	411
+264	cares	K EH R Z	440
+265	cart	K AA R T	398
+266	carve	K AA R V	341
+267	carved	K AA R V D	388
+268	case	K EY S	555
+269	cash	K AE SH	492
+270	casts	K AE S T S	358
+271	cat	K AE T	478
+272	catch	K AE CH	487
+273	cats	K AE T S	446
+274	caves	K EY V Z	369
+275	ceased	S IY S T	381
+276	cells	S EH L Z	475
+277	chain	CH EY N	465
+278	chains	CH EY N Z	411
+279	chair	CH EH R	469
+280	chairs	CH EH R Z	402
+281	champ	CH AE M P	390
+282	champs	CH AE M P S	360
+283	chance	CH AE N S	526
+284	change	CH EY N JH	554
+285	changed	CH EY N JH D	507
+286	chant	CH AE N T	360
+287	chants	CH AE N T S	340
+288	charge	CH AA R JH	502
+289	charged	CH AA R JH D	462
+290	charm	CH AA R M	412
+291	charms	CH AA R M Z	354
+292	chart	CH AA R T	447
+293	charts	CH AA R T S	416
+294	chase	CH EY S	444
+295	chased	CH EY S T	374
+296	chat	CH AE T	457
+297	cheap	CH IY P	471
+298	cheat	CH IY T	406
+299	check	CH EH K	531
+300	checked	CH EH K T	454
+301	checks	CH EH K S	431
+302	cheeks	CH IY K S	382
+303	cheered	CH IH R D	338
+304	cheers	CH IH R Z	413
+305	cheese	CH IY Z	457
+306	chef	SH EH F	423
+307	chefs	SH EH F S	364
+308	chick	CH IH K	408
+309	chief	CH IY F	511
+310	chiefs	CH IY F S	407
+311	child	CH AY L D	530
+312	chill	CH IH L	418
+313	chime	CH AY M	314
+314	chimes	CH AY M Z	306
+315	chin	CH IH N	400
+316	chip	CH IH P	431
+317	chips	CH IH P S	421
+318	choice	CH OY S	508
+319	choked	CH OW K T	353
+320	choose	CH UW Z	491
+321	chop	CH AA P	377
+322	chopped	CH AA P T	378
+323	chords	K AO R D Z	350
+324	chores	CH AO R Z	354
+325	chose	CH OW Z	455
+326	chrome	K R OW M	390
+327	chunk	CH AH NG K	364
+328	chunks	CH AH NG K S	348
+329	clad	K L AE D	358
+330	claim	K L EY M	495
+331	claimed	K L EY M D	464
+332	claims	K L EY M Z	486
+333	clamp	K L AE M P	345
+334	clan	K L AE N	397
+335	clap	K L AE P	354
+336	clash	K L AE SH	397
+337	classed	K L AE S T	331
+338	clause	K L AO Z	399
+339	claw	K L AO	359
+340	clay	K L EY	429
+341	clean	K L IY N	497
+342	cleaned	K L IY N D	402
+343	cleanse	K L EH N Z	347
+344	clear	K L IH R	525
+345	cleared	K L IH R D	420
+346	clears	K L IH R Z	356
+347	clerk	K L ER K	400
+348	clerks	K L ER K S	331
+349	click	K L IH K	482
+350	clicked	K L IH K T	356
+351	cliff	K L IH F	410
+352	cliffs	K L IH F S	366
+353	climb	K L AY M	422
+354	climbed	K L AY M D	385
+355	climbs	K L AY M Z	341
+356	clinch	K L IH N CH	329
+357	cling	K L IH NG	349
+358	clip	K L IH P	426
+359	clips	K L IH P S	404
+360	cloak	K L OW K	357
+361	clock	K L AA K	443
+362	clocks	K L AA K S	358
+363	clogged	K L AO G D	328
+364	clones	K L OW N Z	340
+365	closed	K L OW Z D	490
+366	clot	K L AA T	319
+367	cloth	K L AO TH	403
+368	cloths	K L AO TH S	309
+369	cloud	K L AW D	446
+370	clouds	K L AW D Z	416
+371	clout	K L AW T	323
+372	cloves	K L OW V Z	307
+373	clown	K L AW N	393
+374	club	K L AH B	520
+375	clubs	K L AH B Z	451
+376	clue	K L UW	418
+377	clues	K L UW Z	382
+378	clutch	K L AH CH	388
+379	coach	K OW CH	496
+380	coats	K OW T S	374
+381	code	K OW D	508
+382	codes	K OW D Z	418
+383	coil	K OY L	373
+384	coin	K OY N	419
+385	coined	K OY N D	339
+386	coins	K OY N Z	426
+387	coke	K OW K	408
+388	cold	K OW L D	502
+389	colts	K OW L T S	361
+390	combs	K OW M Z	317
+391	come	K AH M	578
+392	comes	K AH M Z	536
+393	con	K AA N	428
+394	cons	K AA N Z	376
+395	cook	K UH K	465
+396	cooked	K UH K T	411
+397	cooks	K UH K S	365
+398	cool	K UW L	515
+399	cooled	K UW L D	364
+400	cop	K AA P	437
+401	cops	K AA P S	442
+402	core	K AO R	473
+403	cork	K AO R K	371
+404	corn	K AO R N	419
+405	corpse	K AO R P S	376
+406	couch	K AW CH	417
+407	could	K UH D	606
+408	count	K AW N T	483
+409	counts	K AW N T S	428
+410	course	K AO R S	544
+411	court	K AO R T	541
+412	courts	K AO R T S	446
+413	cove	K OW V	364
+414	cows	K AW Z	393
+415	crab	K R AE B	376
+416	crabs	K R AE B Z	340
+417	crack	K R AE K	441
+418	cracked	K R AE K T	399
+419	cracks	K R AE K S	390
+420	craft	K R AE F T	430
+421	crammed	K R AE M D	319
+422	cramped	K R AE M P T	328
+423	cramps	K R AE M P S	332
+424	crane	K R EY N	392
+425	crank	K R AE NG K	361
+426	crash	K R AE SH	455
+427	crashed	K R AE SH T	404
+428	crate	K R EY T	347
+429	crave	K R EY V	347
+430	crawl	K R AO L	377
+431	crawled	K R AO L D	328
+432	cream	K R IY M	462
+433	creek	K R IY K	437
+434	creep	K R IY P	384
+435	creeps	K R IY P S	338
+436	crept	K R EH P T	315
+437	crew	K R UW	470
+438	crib	K R IH B	348
+439	cried	K R AY D	419
+440	cries	K R AY Z	393
+441	crime	K R AY M	489
+442	crimes	K R AY M Z	443
+443	cringe	K R IH N JH	354
+444	crisp	K R IH S P	370
+445	crook	K R UH K	341
+446	crop	K R AA P	415
+447	crops	K R AA P S	405
+448	cross	K R AO S	500
+449	crossed	K R AO S T	435
+450	crouch	K R AW CH	326
+451	crow	K R OW	380
+452	crowd	K R AW D	470
+453	crowds	K R AW D Z	387
+454	crown	K R AW N	456
+455	crowns	K R AW N Z	346
+456	crude	K R UW D	400
+457	cruise	K R UW Z	422
+458	crumbs	K R AH M Z	334
+459	crunch	K R AH N CH	366
+460	crush	K R AH SH	417
+461	crushed	K R AH SH T	403
+462	crust	K R AH S T	370
+463	crux	K R AH K S	305
+464	cry	K R AY	459
+465	cube	K Y UW B	382
+466	cubes	K Y UW B Z	343
+467	cubs	K AH B Z	389
+468	cuffs	K AH F S	324
+469	cult	K AH L T	409
+470	cup	K AH P	511
+471	cups	K AH P S	411
+472	curb	K ER B	379
+473	cure	K Y UH R	432
+474	cured	K Y UH R D	374
+475	cures	K Y UH R Z	334
+476	curls	K ER L Z	342
+477	curse	K ER S	407
+478	curve	K ER V	414
+479	curved	K ER V D	383
+480	curves	K ER V Z	386
+481	cusp	K AH S P	305
+482	cut	K AH T	524
+483	cute	K Y UW T	465
+484	cuts	K AH T S	442
+485	dad	D AE D	495
+486	dads	D AE D Z	363
+487	daft	D AE F T	344
+488	dam	D AE M	417
+489	dame	D EY M	396
+490	damp	D AE M P	362
+491	dams	D AE M Z	352
+492	dance	D AE N S	493
+493	danced	D AE N S T	368
+494	dang	D AE NG	365
+495	dared	D EH R D	352
+496	dark	D AA R K	504
+497	darn	D AA R N	361
+498	dash	D AE SH	400
+499	dashed	D AE SH T	328
+500	date	D EY T	522
+501	dates	D EY T S	454
+502	dawn	D AO N	427
+503	dawned	D AO N D	303
+504	days	D EY Z	561
+505	dazed	D EY Z D	313
+506	dead	D EH D	519
+507	deaf	D EH F	399
+508	deal	D IY L	532
+509	deals	D IY L Z	459
+510	dealt	D EH L T	420
+511	dear	D IH R	477
+512	death	D EH TH	540
+513	deaths	D EH TH S	453
+514	debt	D EH T	469
+515	deck	D EH K	441
+516	deeds	D IY D Z	379
+517	deemed	D IY M D	419
+518	deep	D IY P	505
+519	delve	D EH L V	314
+520	dense	D EH N S	398
+521	depth	D EH P TH	455
+522	depths	D EH P TH S	378
+523	desks	D EH S K S	339
+524	dice	D AY S	376
+525	did	D IH D	596
+526	died	D AY D	520
+527	dies	D AY Z	441
+528	dig	D IH G	422
+529	digs	D IH G Z	338
+530	dipped	D IH P T	354
+531	dirt	D ER T	424
+532	discs	D IH S K S	360
+533	dish	D IH SH	421
+534	ditch	D IH CH	390
+535	ditched	D IH CH T	327
+536	dive	D AY V	412
+537	dock	D AA K	399
+538	dodge	D AA JH	393
+539	dodged	D AA JH D	312
+540	dog	D AO G	510
+541	doll	D AA L	406
+542	dolls	D AA L Z	381
+543	dome	D OW M	390
+544	done	D AH N	558
+545	doomed	D UW M D	377
+546	door	D AO R	508
+547	doors	D AO R Z	454
+548	dorm	D AO R M	358
+549	dose	D OW S	420
+550	dots	D AA T S	376
+551	doubt	D AW T	490
+552	doubts	D AW T S	395
+553	doves	D AH V Z	310
+554	down	D AW N	588
+555	downs	D AW N Z	393
+556	draft	D R AE F T	461
+557	drafts	D R AE F T S	358
+558	drag	D R AE G	429
+559	dragged	D R AE G D	400
+560	drain	D R EY N	407
+561	drained	D R EY N D	369
+562	drank	D R AE NG K	395
+563	draped	D R EY P T	318
+564	draw	D R AO	481
+565	drawn	D R AO N	453
+566	draws	D R AO Z	410
+567	dreamed	D R IY M D	375
+568	dreams	D R IY M Z	459
+569	dreamt	D R EH M T	333
+570	dredge	D R EH JH	304
+571	dress	D R EH S	476
+572	dressed	D R EH S T	442
+573	dried	D R AY D	404
+574	drift	D R IH F T	382
+575	drill	D R IH L	409
+576	drilled	D R IH L D	351
+577	drills	D R IH L Z	359
+578	drink	D R IH NG K	490
+579	drinks	D R IH NG K S	443
+580	drip	D R IH P	358
+581	drive	D R AY V	513
+582	drives	D R AY V Z	428
+583	drone	D R OW N	400
+584	drones	D R OW N Z	378
+585	drool	D R UW L	304
+586	dropped	D R AA P T	473
+587	drops	D R AA P S	433
+588	drought	D R AW T	390
+589	drove	D R OW V	436
+590	drugged	D R AH G D	324
+591	drugs	D R AH G Z	477
+592	drunk	D R AH NG K	461
+593	dry	D R AY	474
+594	dubbed	D AH B D	381
+595	ducks	D AH K S	390
+596	duct	D AH K T	358
+597	ducts	D AH K T S	311
+598	dude	D UW D	481
+599	dudes	D Y UW D Z	395
+600	dug	D AH G	386
+601	duke	D UW K	445
+602	dukes	D UW K S	323
+603	dull	D AH L	394
+604	dumped	D AH M P T	390
+605	dumps	D AH M P S	335
+606	dunes	D UW N Z	337
+607	duped	D UW P T	308
+608	dwarf	D W AO R F	375
+609	dwarfs	D W AO R F S	317
+610	dwarves	D W AO R V Z	314
+611	dwell	D W EH L	357
+612	earned	ER N D	455
+613	earns	ER N Z	356
+614	eased	IY Z D	325
+615	east	IY S T	516
+616	eats	IY T S	395
+617	edged	EH JH D	355
+618	eggs	EH G Z	450
+619	elf	EH L F	365
+620	elk	EH L K	349
+621	else	EH L S	538
+622	elves	EH L V Z	340
+623	end	EH N D	568
+624	ends	EH N D Z	475
+625	etched	EH CH T	326
+626	face	F EY S	545
+627	faced	F EY S T	449
+628	fact	F AE K T	541
+629	failed	F EY L D	482
+630	fails	F EY L Z	426
+631	faint	F EY N T	378
+632	fair	F EH R	499
+633	faith	F EY TH	482
+634	faiths	F EY TH S	320
+635	fake	F EY K	465
+636	faked	F EY K T	335
+637	falls	F AO L Z	463
+638	false	F AO L S	463
+639	famed	F EY M D	360
+640	fan	F AE N	492
+641	fans	F AE N Z	503
+642	far	F AA R	550
+643	farm	F AA R M	475
+644	farms	F AA R M Z	414
+645	fast	F AE S T	513
+646	fat	F AE T	485
+647	faults	F AO L T S	368
+648	fear	F IH R	495
+649	feared	F IH R D	394
+650	fears	F IH R Z	417
+651	feast	F IY S T	395
+652	fed	F EH D	451
+653	feed	F IY D	467
+654	feeds	F IY D Z	389
+655	feel	F IY L	567
+656	feels	F IY L Z	490
+657	fees	F IY Z	453
+658	feet	F IY T	499
+659	fell	F EH L	485
+660	felt	F EH L T	513
+661	fence	F EH N S	421
+662	fetch	F EH CH	365
+663	fetched	F EH CH T	335
+664	feud	F Y UW D	362
+665	few	F Y UW	560
+666	fields	F IY L D Z	460
+667	fierce	F IH R S	392
+668	fig	F IH G	410
+669	fights	F AY T S	419
+670	figs	F IH G Z	341
+671	file	F AY L	475
+672	filed	F AY L D	449
+673	files	F AY L Z	446
+674	filled	F IH L D	470
+675	film	F IH L M	520
+676	filmed	F IH L M D	406
+677	films	F IH L M Z	464
+678	filth	F IH L TH	341
+679	finch	F IH N CH	355
+680	find	F AY N D	576
+681	finds	F AY N D Z	461
+682	firm	F ER M	479
+683	firms	F ER M Z	438
+684	first	F ER S T	611
+685	fish	F IH SH	490
+686	fists	F IH S T S	343
+687	fit	F IH T	495
+688	fits	F IH T S	427
+689	five	F AY V	545
+690	fix	F IH K S	475
+691	fixed	F IH K S T	470
+692	flag	F L AE G	458
+693	flagged	F L AE G D	331
+694	flags	F L AE G Z	409
+695	flakes	F L EY K S	338
+696	flame	F L EY M	407
+697	flames	F L EY M Z	403
+698	flanked	F L AE NG K T	327
+699	flaps	F L AE P S	320
+700	flare	F L EH R	364
+701	flares	F L EH R Z	330
+702	flash	F L AE SH	445
+703	flashed	F L AE SH T	335
+704	flask	F L AE S K	320
+705	flat	F L AE T	472
+706	flats	F L AE T S	377
+707	flawed	F L AO D	372
+708	flaws	F L AO Z	385
+709	fled	F L EH D	405
+710	fledged	F L EH JH D	326
+711	flee	F L IY	381
+712	fleece	F L IY S	336
+713	fleet	F L IY T	433
+714	flew	F L UW	416
+715	flex	F L EH K S	373
+716	flick	F L IH K	363
+717	flies	F L AY Z	409
+718	flights	F L AY T S	421
+719	fling	F L IH NG	333
+720	flint	F L IH N T	377
+721	flip	F L IH P	420
+722	flipped	F L IH P T	365
+723	flirt	F L ER T	352
+724	float	F L OW T	394
+725	floats	F L OW T S	346
+726	flock	F L AA K	369
+727	flood	F L AH D	434
+728	floods	F L AH D Z	378
+729	floor	F L AO R	494
+730	floors	F L AO R Z	404
+731	flop	F L AA P	356
+732	flops	F L AA P S	330
+733	flow	F L OW	468
+734	flown	F L OW N	383
+735	flows	F L OW Z	414
+736	flung	F L AH NG	333
+737	flush	F L AH SH	380
+738	flushed	F L AH SH T	327
+739	flute	F L UW T	352
+740	flux	F L AH K S	357
+741	fly	F L AY	475
+742	foam	F OW M	378
+743	folds	F OW L D Z	343
+744	folk	F OW K	422
+745	folks	F OW K S	459
+746	fond	F AA N D	389
+747	font	F AA N T	380
+748	fonts	F AA N T S	324
+749	food	F UW D	540
+750	foods	F UW D Z	441
+751	fool	F UW L	429
+752	fools	F UW L Z	388
+753	foot	F UH T	487
+754	force	F AO R S	523
+755	forced	F AO R S T	483
+756	forge	F AO R JH	378
+757	forged	F AO R JH D	372
+758	fork	F AO R K	403
+759	forks	F AO R K S	345
+760	form	F AO R M	531
+761	formed	F AO R M D	468
+762	forms	F AO R M Z	473
+763	fort	F AO R T	445
+764	fought	F AO T	449
+765	foul	F AW L	405
+766	found	F AW N D	568
+767	four	F AO R	553
+768	fox	F AA K S	466
+769	frame	F R EY M	458
+770	framed	F R EY M D	390
+771	frames	F R EY M Z	401
+772	fraud	F R AO D	437
+773	freak	F R IY K	408
+774	freaked	F R IY K T	352
+775	freaks	F R IY K S	356
+776	free	F R IY	563
+777	freed	F R IY D	385
+778	freeze	F R IY Z	411
+779	freight	F R EY T	399
+780	fridge	F R IH JH	402
+781	friend	F R EH N D	537
+782	fries	F R AY Z	381
+783	fringe	F R IH N JH	386
+784	frog	F R AA G	389
+785	frogs	F R AA G Z	356
+786	front	F R AH N T	528
+787	fronts	F R AH N T S	356
+788	frost	F R AO S T	395
+789	frown	F R AW N	326
+790	fruit	F R UW T	457
+791	fruits	F R UW T S	407
+792	fry	F R AY	389
+793	fudge	F AH JH	333
+794	full	F UH L	554
+795	fumes	F Y UW M Z	334
+796	fun	F AH N	530
+797	fund	F AH N D	482
+798	funds	F AH N D Z	474
+799	funk	F AH NG K	371
+800	fuse	F Y UW Z	362
+801	fused	F Y UW Z D	340
+802	fuss	F AH S	362
+803	gag	G AE G	363
+804	gain	G EY N	481
+805	gained	G EY N D	449
+806	gains	G EY N Z	425
+807	game	G EY M	572
+808	games	G EY M Z	544
+809	gang	G AE NG	450
+810	gangs	G AE NG Z	373
+811	gap	G AE P	447
+812	gaps	G AE P S	386
+813	gasp	G AE S P	345
+814	gate	G EY T	447
+815	gates	G EY T S	430
+816	gauge	G EY JH	402
+817	gave	G EY V	525
+818	gear	G IH R	446
+819	gears	G IH R Z	367
+820	geek	G IY K	361
+821	gem	JH EH M	387
+822	gems	JH EH M Z	375
+823	gene	JH IY N	436
+824	genes	JH IY N Z	414
+825	germs	JH ER M Z	339
+826	ghosts	G OW S T S	388
+827	gig	G IH G	398
+828	gigs	G IH G Z	360
+829	girl	G ER L	538
+830	girls	G ER L Z	517
+831	gist	JH IH S T	318
+832	give	G IH V	571
+833	gives	G IH V Z	503
+834	glanced	G L AE N S T	317
+835	gland	G L AE N D	338
+836	glands	G L AE N D Z	339
+837	glare	G L EH R	336
+838	glaze	G L EY Z	328
+839	glazed	G L EY Z D	334
+840	glee	G L IY	349
+841	glide	G L AY D	333
+842	glimpse	G L IH M P S	381
+843	glitch	G L IH CH	345
+844	globe	G L OW B	428
+845	globes	G L OW B Z	305
+846	gloom	G L UW M	331
+847	glove	G L AH V	373
+848	gloves	G L AH V Z	404
+849	glow	G L OW	391
+850	glue	G L UW	380
+851	glued	G L UW D	341
+852	goal	G OW L	506
+853	goals	G OW L Z	495
+854	goat	G OW T	402
+855	goats	G OW T S	372
+856	gods	G AA D Z	440
+857	goes	G OW Z	522
+858	gold	G OW L D	517
+859	gone	G AO N	517
+860	gong	G AO NG	345
+861	goods	G UH D Z	460
+862	goons	G UW N Z	321
+863	goose	G UW S	384
+864	gorge	G AO R JH	340
+865	gosh	G AA SH	390
+866	got	G AA T	591
+867	gown	G AW N	375
+868	grab	G R AE B	452
+869	grabbed	G R AE B D	407
+870	grabs	G R AE B Z	373
+871	grace	G R EY S	456
+872	grade	G R EY D	480
+873	grades	G R EY D Z	428
+874	graft	G R AE F T	347
+875	grains	G R EY N Z	370
+876	gram	G R AE M	376
+877	grams	G R AE M Z	382
+878	grant	G R AE N T	467
+879	grants	G R AE N T S	415
+880	grapes	G R EY P S	373
+881	graph	G R AE F	405
+882	graphs	G R AE F S	355
+883	grasp	G R AE S P	397
+884	grave	G R EY V	431
+885	graves	G R EY V Z	387
+886	gray	G R EY	445
+887	grease	G R IY S	372
+888	great	G R EY T	588
+889	greed	G R IY D	373
+890	green	G R IY N	513
+891	greens	G R IY N Z	386
+892	greet	G R IY T	373
+893	grew	G R UW	469
+894	grid	G R IH D	418
+895	grids	G R IH D Z	313
+896	grief	G R IY F	408
+897	grill	G R IH L	384
+898	grilled	G R IH L D	371
+899	grim	G R IH M	369
+900	grin	G R IH N	359
+901	grip	G R IH P	411
+902	grips	G R IH P S	347
+903	groomed	G R UW M D	316
+904	groove	G R UW V	374
+905	gross	G R OW S	445
+906	grossed	G R OW S T	317
+907	group	G R UW P	557
+908	grouped	G R UW P T	352
+909	groups	G R UW P S	512
+910	grove	G R OW V	394
+911	groves	G R OW V Z	340
+912	grow	G R OW	490
+913	growl	G R AW L	314
+914	grown	G R OW N	467
+915	grows	G R OW Z	418
+916	growth	G R OW TH	503
+917	grub	G R AH B	312
+918	grudge	G R AH JH	333
+919	grunt	G R AH N T	315
+920	guess	G EH S	517
+921	guest	G EH S T	458
+922	guests	G EH S T S	442
+923	guide	G AY D	475
+924	guides	G AY D Z	399
+925	guild	G IH L D	393
+926	gulf	G AH L F	428
+927	gum	G AH M	394
+928	gun	G AH N	496
+929	guns	G AH N Z	466
+930	gust	G AH S T	310
+931	guts	G AH T S	377
+932	guys	G AY Z	541
+933	gym	JH IH M	443
+934	hacked	HH AE K T	382
+935	had	HH AE D	633
+936	hair	HH EH R	508
+937	half	HH AE F	541
+938	halves	HH AE V Z	347
+939	ham	HH AE M	412
+940	hand	HH AE N D	541
+941	hang	HH AE NG	460
+942	hanged	HH AE NG D	356
+943	hangs	HH AE NG Z	370
+944	harm	HH AA R M	447
+945	harmed	HH AA R M D	348
+946	harp	HH AA R P	340
+947	harsh	HH AA R SH	414
+948	hatched	HH AE CH T	326
+949	hate	HH EY T	511
+950	hates	HH EY T S	415
+951	hats	HH AE T S	401
+952	haunts	HH AO N T S	322
+953	have	HH AE V	671
+954	hawk	HH AO K	381
+955	hawks	HH AO K S	389
+956	head	HH EH D	551
+957	heads	HH EH D Z	467
+958	heal	HH IY L	412
+959	health	HH EH L TH	544
+960	heard	HH ER D	527
+961	hears	HH IY R Z	378
+962	heart	HH AA R T	531
+963	hearts	HH AA R T S	444
+964	heat	HH IY T	486
+965	hedge	HH EH JH	374
+966	heels	HH IY L Z	406
+967	heights	HH AY T S	414
+968	heist	HH AY S T	339
+969	held	HH EH L D	524
+970	hell	HH EH L	510
+971	helm	HH EH L M	365
+972	help	HH EH L P	575
+973	helped	HH EH L P T	488
+974	helps	HH EH L P S	474
+975	hemp	HH EH M P	342
+976	hence	HH EH N S	438
+977	hens	HH EH N Z	325
+978	herbs	ER B Z	365
+979	here	HH IY R	597
+980	hers	HH ER Z	397
+981	hide	HH AY D	454
+982	hides	HH AY D Z	369
+983	hike	HH AY K	395
+984	hill	HH IH L	482
+985	hills	HH IH L Z	446
+986	hinge	HH IH N JH	332
+987	hinged	HH IH N JH D	307
+988	hint	HH IH N T	407
+989	hints	HH IH N T S	385
+990	hip	HH IH P	446
+991	hips	HH IH P S	379
+992	his	HH IH Z	651
+993	hit	HH IH T	537
+994	hits	HH IH T S	465
+995	hoax	HH OW K S	353
+996	hog	HH AA G	357
+997	hogs	HH AA G Z	317
+998	hoist	HH OY S T	312
+999	hold	HH OW L D	519
+1000	holds	HH OW L D Z	460
+1001	holes	HH OW L Z	435
+1002	home	HH OW M	581
+1003	homes	HH OW M Z	469
+1004	hood	HH UH D	421
+1005	hook	HH UH K	437
+1006	hooked	HH UH K T	392
+1007	hooks	HH UH K S	365
+1008	hoops	HH UW P S	345
+1009	hop	HH AA P	440
+1010	hope	HH OW P	544
+1011	hoped	HH OW P T	428
+1012	hopes	HH OW P S	440
+1013	horn	HH AO R N	414
+1014	horns	HH AO R N Z	380
+1015	horse	HH AO R S	476
+1016	hosts	HH OW S T S	423
+1017	hot	HH AA T	516
+1018	hounds	HH AW N D Z	319
+1019	hub	HH AH B	408
+1020	hubs	HH AH B Z	340
+1021	hue	HH Y UW	349
+1022	hug	HH AH G	409
+1023	hugged	HH AH G D	343
+1024	hugs	HH AH G Z	370
+1025	hulk	HH AH L K	372
+1026	hung	HH AH NG	421
+1027	hunt	HH AH N T	449
+1028	hunts	HH AH N T S	335
+1029	hurt	HH ER T	494
+1030	hurts	HH ER T S	430
+1031	hush	HH AH SH	347
+1032	hymns	HH IH M Z	334
+1033	hype	HH AY P	403
+1034	hyped	HH AY P T	354
+1035	iced	AY S T	346
+1036	inch	IH N CH	449
+1037	ink	IH NG K	407
+1038	isles	AY L Z	358
+1039	its	IH T S	614
+1040	jack	JH AE K	482
+1041	jade	JH EY D	378
+1042	jail	JH EY L	462
+1043	jailed	JH EY L D	359
+1044	jam	JH AE M	417
+1045	jammed	JH AE M D	334
+1046	jar	JH AA R	393
+1047	jars	JH AA R Z	345
+1048	jaws	JH AO Z	356
+1049	jazz	JH AE Z	431
+1050	jerk	JH ER K	400
+1051	jerks	JH ER K S	328
+1052	jet	JH EH T	429
+1053	jets	JH EH T S	409
+1054	jive	JH AY V	308
+1055	jobs	JH AA B Z	498
+1056	jog	JH AA G	330
+1057	join	JH OY N	500
+1058	joined	JH OY N D	473
+1059	joins	JH OY N Z	404
+1060	joint	JH OY N T	471
+1061	joints	JH OY N T S	382
+1062	joke	JH OW K	468
+1063	jokes	JH OW K S	433
+1064	jolt	JH OW L T	302
+1065	judge	JH AH JH	495
+1066	judged	JH AH JH D	396
+1067	juice	JH UW S	436
+1068	junk	JH AH NG K	403
+1069	keen	K IY N	413
+1070	keep	K IY P	566
+1071	keeps	K IY P S	467
+1072	keys	K IY Z	439
+1073	kick	K IH K	472
+1074	kicked	K IH K T	438
+1075	kicks	K IH K S	407
+1076	kid	K IH D	499
+1077	kids	K IH D Z	528
+1078	kill	K IH L	509
+1079	killed	K IH L D	522
+1080	kills	K IH L Z	434
+1081	kiln	K IH L N	311
+1082	kind	K AY N D	545
+1083	king	K IH NG	517
+1084	kings	K IH NG Z	441
+1085	kiss	K IH S	458
+1086	knees	N IY Z	418
+1087	knife	N AY F	441
+1088	knives	N AY V Z	384
+1089	knobs	N AA B Z	302
+1090	knock	N AA K	435
+1091	knocked	N AA K T	424
+1092	known	N OW N	539
+1093	knows	N OW Z	507
+1094	lab	L AE B	442
+1095	labs	L AE B Z	382
+1096	lack	L AE K	492
+1097	lacks	L AE K S	389
+1098	lads	L AE D Z	386
+1099	laid	L EY D	456
+1100	lake	L EY K	483
+1101	lakes	L EY K S	414
+1102	lamp	L AE M P	405
+1103	lamps	L AE M P S	373
+1104	land	L AE N D	522
+1105	lands	L AE N D Z	437
+1106	lanes	L EY N Z	397
+1107	lap	L AE P	418
+1108	large	L AA R JH	539
+1109	lasts	L AE S T S	390
+1110	laugh	L AE F	466
+1111	laughed	L AE F T	424
+1112	laughs	L AE F S	408
+1113	laws	L AO Z	489
+1114	leaf	L IY F	422
+1115	league	L IY G	513
+1116	leagues	L IY G Z	390
+1117	leaked	L IY K T	400
+1118	leaks	L IY K S	388
+1119	lean	L IY N	414
+1120	leaned	L IY N D	341
+1121	leaps	L IY P S	336
+1122	learn	L ER N	517
+1123	learnt	L ER N T	387
+1124	leash	L IY SH	347
+1125	least	L IY S T	544
+1126	leave	L IY V	534
+1127	leaves	L IY V Z	479
+1128	led	L EH D	511
+1129	left	L EH F T	562
+1130	leg	L EH G	466
+1131	legs	L EH G Z	467
+1132	lend	L EH N D	392
+1133	lens	L EH N Z	417
+1134	less	L EH S	549
+1135	lets	L EH T S	451
+1136	lifts	L IH F T S	376
+1137	likes	L AY K S	473
+1138	limb	L IH M	370
+1139	limbs	L IH M Z	374
+1140	limp	L IH M P	343
+1141	lined	L AY N D	408
+1142	lines	L AY N Z	495
+1143	link	L IH NG K	499
+1144	linked	L IH NG K T	454
+1145	links	L IH NG K S	472
+1146	lips	L IH P S	435
+1147	list	L IH S T	528
+1148	lists	L IH S T S	438
+1149	load	L OW D	458
+1150	loads	L OW D Z	422
+1151	loaf	L OW F	349
+1152	loan	L OW N	468
+1153	loans	L OW N Z	451
+1154	lock	L AA K	451
+1155	locked	L AA K T	443
+1156	lodge	L AA JH	408
+1157	lodged	L AA JH D	349
+1158	loft	L AO F T	351
+1159	log	L AO G	437
+1160	logged	L AO G D	365
+1161	logs	L AO G Z	381
+1162	long	L AO NG	581
+1163	look	L UH K	581
+1164	looked	L UH K T	511
+1165	looks	L UH K S	536
+1166	looms	L UW M Z	323
+1167	loop	L UW P	429
+1168	loops	L UW P S	365
+1169	loose	L UW S	446
+1170	lord	L AO R D	510
+1171	lords	L AO R D Z	408
+1172	lose	L UW Z	508
+1173	loss	L AO S	507
+1174	lost	L AO S T	539
+1175	lots	L AA T S	488
+1176	loud	L AW D	453
+1177	lounge	L AW N JH	392
+1178	love	L AH V	582
+1179	loved	L AH V D	500
+1180	loves	L AH V Z	466
+1181	luck	L AH K	491
+1182	lung	L AH NG	410
+1183	lungs	L AH NG Z	397
+1184	lure	L UH R	367
+1185	lured	L UH R D	326
+1186	mad	M AE D	474
+1187	made	M EY D	592
+1188	main	M EY N	524
+1189	make	M EY K	608
+1190	makes	M EY K S	546
+1191	male	M EY L	489
+1192	males	M EY L Z	421
+1193	mall	M AO L	429
+1194	man	M AE N	582
+1195	map	M AE P	476
+1196	maps	M AE P S	442
+1197	march	M AA R CH	526
+1198	marched	M AA R CH T	375
+1199	mark	M AA R K	505
+1200	marked	M AA R K T	450
+1201	marks	M AA R K S	449
+1202	marsh	M AA R SH	387
+1203	mashed	M AE SH T	339
+1204	mask	M AE S K	431
+1205	masked	M AE S K T	365
+1206	masks	M AE S K S	388
+1207	mass	M AE S	487
+1208	match	M AE CH	513
+1209	matched	M AE CH T	401
+1210	mate	M EY T	455
+1211	mates	M EY T S	399
+1212	math	M AE TH	445
+1213	meal	M IY L	448
+1214	meals	M IY L Z	419
+1215	mean	M IY N	553
+1216	means	M IY N Z	544
+1217	meant	M EH N T	494
+1218	meet	M IY T	527
+1219	meets	M IY T S	436
+1220	melt	M EH L T	396
+1221	melts	M EH L T S	341
+1222	meme	M IY M	391
+1223	memes	M EH M Z	375
+1224	men	M EH N	551
+1225	merge	M ER JH	375
+1226	merged	M ER JH D	367
+1227	mesh	M EH SH	375
+1228	mess	M EH S	457
+1229	met	M EH T	509
+1230	mice	M AY S	409
+1231	mid	M IH D	482
+1232	mild	M AY L D	411
+1233	milk	M IH L K	466
+1234	mill	M IH L	438
+1235	mills	M IH L Z	422
+1236	mind	M AY N D	541
+1237	minds	M AY N D Z	445
+1238	mine	M AY N	504
+1239	mines	M AY N Z	418
+1240	mint	M IH N T	392
+1241	miss	M IH S	522
+1242	missed	M IH S T	483
+1243	mix	M IH K S	471
+1244	mixed	M IH K S T	464
+1245	mob	M AA B	403
+1246	mocked	M AA K T	343
+1247	mode	M OW D	463
+1248	modes	M OW D Z	396
+1249	moist	M OY S T	369
+1250	mom	M AA M	512
+1251	moms	M AA M Z	386
+1252	monk	M AH NG K	393
+1253	monks	M AH NG K S	372
+1254	month	M AH N TH	525
+1255	months	M AH N TH S	535
+1256	mood	M UW D	444
+1257	moods	M UW D Z	337
+1258	moon	M UW N	470
+1259	moors	M UH R Z	318
+1260	more	M AO R	636
+1261	morgue	M AO R G	308
+1262	morph	M AO R F	307
+1263	moths	M AO TH S	321
+1264	mound	M AW N D	360
+1265	mount	M AW N T	447
+1266	mounts	M AW N T S	352
+1267	mouse	M AW S	431
+1268	mouth	M AW TH	483
+1269	mouthed	M AW DH D	309
+1270	move	M UW V	535
+1271	moved	M UW V D	501
+1272	moves	M UW V Z	459
+1273	much	M AH CH	600
+1274	mud	M AH D	413
+1275	mugs	M AH G Z	324
+1276	mule	M Y UW L	344
+1277	mules	M Y UW L Z	311
+1278	mum	M AH M	441
+1279	muse	M Y UW Z	359
+1280	must	M AH S T	568
+1281	mute	M Y UW T	366
+1282	myth	M IH TH	408
+1283	myths	M IH TH S	375
+1284	nail	N EY L	421
+1285	nailed	N EY L D	377
+1286	nails	N EY L Z	404
+1287	name	N EY M	561
+1288	named	N EY M D	495
+1289	names	N EY M Z	491
+1290	nap	N AE P	382
+1291	near	N IH R	529
+1292	neck	N EH K	463
+1293	necks	N EH K S	340
+1294	need	N IY D	597
+1295	needs	N IY D Z	537
+1296	nerve	N ER V	419
+1297	nerves	N ER V Z	402
+1298	nest	N EH S T	407
+1299	nests	N EH S T S	343
+1300	net	N EH T	476
+1301	nib	N IH B	306
+1302	niece	N IY S	382
+1303	nights	N AY T S	447
+1304	nine	N AY N	487
+1305	ninth	N AY N TH	407
+1306	nod	N AA D	374
+1307	nodes	N OW D Z	378
+1308	noise	N OY Z	455
+1309	none	N AH N	493
+1310	noon	N UW N	411
+1311	nope	N OW P	426
+1312	norms	N AO R M Z	376
+1313	nosed	N OW Z D	314
+1314	not	N AA T	669
+1315	notch	N AA CH	378
+1316	note	N OW T	504
+1317	notes	N OW T S	484
+1318	nouns	N AW N Z	326
+1319	nuke	N UW K	329
+1320	null	N AH L	373
+1321	nurse	N ER S	440
+1322	nut	N AH T	404
+1323	nuts	N AH T S	430
+1324	oaks	OW K S	361
+1325	odds	AA D Z	428
+1326	oft	AO F T	325
+1327	old	OW L D	575
+1328	once	W AH N S	553
+1329	one	W AH N	647
+1330	ones	W AH N Z	507
+1331	oops	UW P S	373
+1332	opt	AA P T	390
+1333	orb	AO R B	326
+1334	ounce	AW N S	380
+1335	outs	AW T S	386
+1336	owls	AW L Z	341
+1337	owned	OW N D	476
+1338	owns	OW N Z	421
+1339	pace	P EY S	438
+1340	pack	P AE K	466
+1341	packed	P AE K T	431
+1342	packs	P AE K S	394
+1343	pads	P AE D Z	377
+1344	page	P EY JH	512
+1345	paid	P EY D	512
+1346	pains	P EY N Z	384
+1347	paint	P EY N T	452
+1348	paints	P EY N T S	366
+1349	paired	P EH R D	378
+1350	pairs	P EH R Z	411
+1351	pals	P AE L Z	356
+1352	pants	P AE N T S	448
+1353	par	P AA R	415
+1354	park	P AA R K	516
+1355	parked	P AA R K T	391
+1356	parks	P AA R K S	433
+1357	part	P AA R T	578
+1358	parts	P AA R T S	507
+1359	pass	P AE S	505
+1360	past	P AE S T	536
+1361	patch	P AE CH	420
+1362	path	P AE TH	471
+1363	pause	P AO Z	400
+1364	paused	P AO Z D	338
+1365	paved	P EY V D	362
+1366	pawn	P AO N	353
+1367	pays	P EY Z	426
+1368	peak	P IY K	453
+1369	pearl	P ER L	414
+1370	peers	P IH R Z	402
+1371	pegged	P EH G D	307
+1372	pen	P EH N	438
+1373	pens	P EH N Z	375
+1374	pep	P EH P	352
+1375	perched	P ER CH T	324
+1376	perks	P ER K S	362
+1377	pet	P EH T	445
+1378	pets	P EH T S	408
+1379	pew	P Y UW	341
+1380	phase	F EY Z	464
+1381	phone	F OW N	530
+1382	phones	F OW N Z	445
+1383	phrase	F R EY Z	430
+1384	pick	P IH K	508
+1385	picked	P IH K T	472
+1386	picks	P IH K S	424
+1387	piece	P IY S	504
+1388	pierce	P IH R S	393
+1389	pierced	P IH R S T	346
+1390	pig	P IH G	414
+1391	pigs	P IH G Z	399
+1392	pile	P AY L	414
+1393	pinch	P IH N CH	376
+1394	pine	P AY N	410
+1395	pink	P IH NG K	452
+1396	pinned	P IH N D	366
+1397	pins	P IH N Z	380
+1398	pint	P AY N T	366
+1399	pipe	P AY P	425
+1400	pipes	P AY P S	395
+1401	pitch	P IH CH	443
+1402	pitched	P IH CH T	384
+1403	placed	P L EY S T	485
+1404	plagued	P L EY G D	345
+1405	plaid	P L AE D	333
+1406	planks	P L AE NG K S	313
+1407	planned	P L AE N D	469
+1408	plans	P L AE N Z	501
+1409	plant	P L AE N T	489
+1410	plants	P L AE N T S	471
+1411	plaque	P L AE K	369
+1412	plates	P L EY T S	422
+1413	plea	P L IY	395
+1414	plead	P L IY D	363
+1415	please	P L IY Z	566
+1416	pleased	P L IY Z D	444
+1417	pledge	P L EH JH	400
+1418	pledged	P L EH JH D	364
+1419	plot	P L AA T	458
+1420	plots	P L AA T S	377
+1421	plow	P L AW	321
+1422	ploy	P L OY	322
+1423	plucked	P L AH K T	318
+1424	plug	P L AH G	414
+1425	plugged	P L AH G D	344
+1426	plugs	P L AH G Z	347
+1427	plum	P L AH M	355
+1428	plume	P L UW M	319
+1429	plump	P L AH M P	319
+1430	plunge	P L AH N JH	349
+1431	plunged	P L AH N JH D	340
+1432	plus	P L AH S	495
+1433	pod	P AA D	371
+1434	pods	P AA D Z	345
+1435	point	P OY N T	554
+1436	points	P OY N T S	523
+1437	poised	P OY Z D	343
+1438	poked	P OW K T	323
+1439	poll	P OW L	435
+1440	polls	P OW L Z	410
+1441	pond	P AA N D	398
+1442	ponds	P AA N D Z	346
+1443	pool	P UW L	467
+1444	pools	P UW L Z	387
+1445	poor	P UW R	509
+1446	pop	P AA P	487
+1447	pope	P OW P	438
+1448	popes	P OW P Z	308
+1449	popped	P AA P T	385
+1450	pops	P AA P S	394
+1451	porch	P AO R CH	385
+1452	pork	P AO R K	403
+1453	port	P AO R T	473
+1454	ports	P AO R T S	407
+1455	posed	P OW Z D	381
+1456	posts	P OW S T S	465
+1457	pouch	P AW CH	343
+1458	pound	P AW N D	432
+1459	praise	P R EY Z	431
+1460	praised	P R EY Z D	402
+1461	prank	P R AE NG K	370
+1462	pray	P R EY	440
+1463	preach	P R IY CH	369
+1464	press	P R EH S	516
+1465	pressed	P R EH S T	412
+1466	price	P R AY S	523
+1467	priced	P R AY S T	397
+1468	pride	P R AY D	449
+1469	priest	P R IY S T	433
+1470	priests	P R IY S T S	401
+1471	prime	P R AY M	481
+1472	prince	P R IH N S	472
+1473	print	P R IH N T	454
+1474	prints	P R IH N T S	408
+1475	prize	P R AY Z	459
+1476	prized	P R AY Z D	334
+1477	probe	P R OW B	399
+1478	probes	P R OW B Z	343
+1479	prom	P R AA M	378
+1480	prompt	P R AA M P T	386
+1481	prone	P R OW N	393
+1482	proof	P R UW F	470
+1483	proofs	P R UW F S	337
+1484	prop	P R AA P	377
+1485	props	P R AA P S	372
+1486	prose	P R OW Z	372
+1487	proud	P R AW D	478
+1488	prove	P R UW V	477
+1489	proved	P R UW V D	448
+1490	proves	P R UW V Z	406
+1491	pub	P AH B	423
+1492	pubs	P AH B Z	356
+1493	puff	P AH F	355
+1494	pull	P UH L	482
+1495	pulled	P UH L D	467
+1496	pulls	P UH L Z	401
+1497	pulp	P AH L P	368
+1498	pulse	P AH L S	406
+1499	pumped	P AH M P T	379
+1500	pumps	P AH M P S	383
+1501	punch	P AH N CH	432
+1502	punched	P AH N CH T	383
+1503	punk	P AH NG K	420
+1504	punt	P AH N T	348
+1505	pure	P Y UH R	464
+1506	purge	P ER JH	357
+1507	push	P UH SH	482
+1508	pushed	P UH SH T	443
+1509	put	P UH T	566
+1510	puts	P UH T S	453
+1511	quad	K W AA D	370
+1512	quail	K W EY L	313
+1513	quaint	K W EY N T	327
+1514	quake	K W EY K	345
+1515	quark	K W AA R K	305
+1516	quartz	K W AO R T S	370
+1517	queen	K W IY N	486
+1518	queens	K W IY N Z	406
+1519	quest	K W EH S T	427
+1520	quick	K W IH K	498
+1521	quilt	K W IH L T	325
+1522	quit	K W IH T	454
+1523	quite	K W AY T	529
+1524	quits	K W IH T S	339
+1525	quiz	K W IH Z	382
+1526	quote	K W OW T	451
+1527	quotes	K W OW T S	425
+1528	race	R EY S	508
+1529	rage	R EY JH	411
+1530	rags	R AE G Z	333
+1531	raids	R EY D Z	389
+1532	rail	R EY L	441
+1533	raise	R EY Z	475
+1534	raised	R EY Z D	484
+1535	ram	R AE M	419
+1536	ramp	R AE M P	383
+1537	rams	R AE M Z	374
+1538	ran	R AE N	487
+1539	ranch	R AE N CH	403
+1540	range	R EY N JH	512
+1541	ranged	R EY N JH D	374
+1542	rank	R AE NG K	444
+1543	ranked	R AE NG K T	435
+1544	ranks	R AE NG K S	423
+1545	rant	R AE N T	367
+1546	rare	R EH R	477
+1547	rate	R EY T	514
+1548	rates	R EY T S	488
+1549	rats	R AE T S	405
+1550	reach	R IY CH	494
+1551	reached	R IY CH T	485
+1552	real	R IY L	560
+1553	realm	R EH L M	406
+1554	realms	R EH L M Z	345
+1555	rear	R IH R	443
+1556	red	R EH D	532
+1557	reds	R EH D Z	391
+1558	reefs	R IY F S	336
+1559	rent	R EH N T	458
+1560	rents	R EH N T S	358
+1561	rest	R EH S T	523
+1562	rests	R EH S T S	364
+1563	ribs	R IH B Z	380
+1564	rice	R AY S	455
+1565	rich	R IH CH	491
+1566	rid	R IH D	450
+1567	rides	R AY D Z	406
+1568	ridge	R IH JH	412
+1569	rigged	R IH G D	363
+1570	rights	R AY T S	519
+1571	ring	R IH NG	481
+1572	rings	R IH NG Z	433
+1573	rinse	R IH N S	348
+1574	ripe	R AY P	367
+1575	ripped	R IH P T	406
+1576	rise	R AY Z	481
+1577	risk	R IH S K	505
+1578	risked	R IH S K T	337
+1579	risks	R IH S K S	435
+1580	road	R OW D	524
+1581	roads	R OW D Z	455
+1582	rob	R AA B	435
+1583	robbed	R AA B D	388
+1584	robes	R OW B Z	339
+1585	rock	R AA K	503
+1586	rocks	R AA K S	438
+1587	rod	R AA D	414
+1588	rogue	R OW G	389
+1589	role	R OW L	516
+1590	roles	R OW L Z	444
+1591	rolled	R OW L D	421
+1592	roofs	R UW F S	358
+1593	room	R UW M	539
+1594	rooms	R UW M Z	456
+1595	root	R UW T	441
+1596	roots	R UW T S	434
+1597	ropes	R OW P S	366
+1598	rough	R AH F	449
+1599	rubbed	R AH B D	357
+1600	rule	R UW L	494
+1601	ruled	R UW L D	430
+1602	rules	R UW L Z	506
+1603	run	R AH N	549
+1604	runs	R AH N Z	484
+1605	rush	R AH SH	448
+1606	rushed	R AH SH T	398
+1607	rust	R AH S T	374
+1608	sad	S AE D	484
+1609	safe	S EY F	507
+1610	said	S EH D	601
+1611	saint	S EY N T	441
+1612	saints	S EY N T S	416
+1613	sale	S EY L	499
+1614	sales	S EY L Z	502
+1615	salts	S AO L T S	341
+1616	same	S EY M	580
+1617	sand	S AE N D	444
+1618	sands	S AE N D Z	381
+1619	sang	S AE NG	410
+1620	sank	S AE NG K	370
+1621	sat	S AE T	464
+1622	sauce	S AO S	430
+1623	save	S EY V	514
+1624	saved	S EY V D	467
+1625	saves	S EY V Z	407
+1626	scale	S K EY L	483
+1627	scaled	S K EY L D	355
+1628	scales	S K EY L Z	398
+1629	scalp	S K AE L P	348
+1630	scam	S K AE M	394
+1631	scams	S K AE M Z	337
+1632	scan	S K AE N	407
+1633	scans	S K AE N Z	362
+1634	scar	S K AA R	377
+1635	scarce	S K EH R S	361
+1636	scare	S K EH R	407
+1637	scared	S K EH R D	460
+1638	scarf	S K AA R F	368
+1639	scars	S K AA R Z	376
+1640	scenes	S IY N Z	458
+1641	scheme	S K IY M	457
+1642	schemes	S K IY M Z	403
+1643	school	S K UW L	571
+1644	schools	S K UW L Z	505
+1645	scoop	S K UW P	369
+1646	scope	S K OW P	426
+1647	score	S K AO R	483
+1648	scored	S K AO R D	463
+1649	scores	S K AO R Z	443
+1650	scotch	S K AA CH	369
+1651	scourge	S K ER JH	319
+1652	scout	S K AW T	397
+1653	scouts	S K AW T S	377
+1654	scrap	S K R AE P	390
+1655	scrape	S K R EY P	340
+1656	scraps	S K R AE P S	339
+1657	scratch	S K R AE CH	416
+1658	scream	S K R IY M	414
+1659	screams	S K R IY M Z	384
+1660	screen	S K R IY N	485
+1661	screens	S K R IY N Z	403
+1662	screw	S K R UW	425
+1663	screwed	S K R UW D	400
+1664	screws	S K R UW Z	364
+1665	scribe	S K R AY B	308
+1666	script	S K R IH P T	436
+1667	scroll	S K R OW L	386
+1668	scrolls	S K R OW L Z	341
+1669	scrub	S K R AH B	369
+1670	scum	S K AH M	371
+1671	seats	S IY T S	453
+1672	seeds	S IY D Z	428
+1673	seek	S IY K	461
+1674	seeks	S IY K S	413
+1675	seem	S IY M	508
+1676	seemed	S IY M D	482
+1677	seems	S IY M Z	524
+1678	seen	S IY N	552
+1679	seized	S IY Z D	403
+1680	self	S EH L F	525
+1681	sell	S EH L	498
+1682	selves	S EH L V Z	342
+1683	send	S EH N D	511
+1684	sends	S EH N D Z	415
+1685	sense	S EH N S	519
+1686	sensed	S EH N S T	332
+1687	sent	S EH N T	516
+1688	serve	S ER V	485
+1689	served	S ER V D	481
+1690	serves	S ER V Z	439
+1691	set	S EH T	559
+1692	sets	S EH T S	469
+1693	shades	SH EY D Z	400
+1694	shaft	SH AE F T	390
+1695	shafts	SH AE F T S	329
+1696	shake	SH EY K	433
+1697	shakes	SH EY K S	365
+1698	shall	SH AE L	503
+1699	shame	SH EY M	455
+1700	shape	SH EY P	472
+1701	shaped	SH EY P T	438
+1702	shapes	SH EY P S	399
+1703	share	SH EH R	520
+1704	shared	SH EH R D	468
+1705	shares	SH EH R Z	460
+1706	shark	SH AA R K	410
+1707	sharks	SH AA R K S	396
+1708	sharp	SH AA R P	448
+1709	shave	SH EY V	383
+1710	shaved	SH EY V D	366
+1711	sheds	SH EH D Z	348
+1712	sheep	SH IY P	419
+1713	sheet	SH IY T	440
+1714	sheets	SH IY T S	416
+1715	shelf	SH EH L F	402
+1716	shell	SH EH L	439
+1717	shells	SH EH L Z	393
+1718	shelves	SH EH L V Z	376
+1719	shifts	SH IH F T S	401
+1720	shin	SH IH N	369
+1721	shine	SH AY N	417
+1722	shines	SH AY N Z	360
+1723	ship	SH IH P	493
+1724	shipped	SH IH P T	403
+1725	ships	SH IH P S	455
+1726	shirt	SH ER T	463
+1727	shirts	SH ER T S	422
+1728	shock	SH AA K	446
+1729	shocked	SH AA K T	427
+1730	shoes	SH UW Z	467
+1731	shook	SH UH K	405
+1732	shoot	SH UW T	473
+1733	shoots	SH UW T S	396
+1734	shop	SH AA P	488
+1735	shops	SH AA P S	434
+1736	shore	SH AO R	433
+1737	shores	SH AO R Z	377
+1738	short	SH AO R T	533
+1739	shorts	SH AO R T S	407
+1740	shot	SH AA T	522
+1741	shots	SH AA T S	463
+1742	should	SH UH D	599
+1743	shout	SH AW T	406
+1744	shove	SH AH V	366
+1745	shoved	SH AH V D	346
+1746	showed	SH OW D	486
+1747	shown	SH OW N	490
+1748	shows	SH OW Z	523
+1749	shred	SH R EH D	332
+1750	shrewd	SH R UW D	311
+1751	shrimp	SH R IH M P	379
+1752	shrine	SH R AY N	373
+1753	shrink	SH R IH NG K	373
+1754	shrub	SH R AH B	319
+1755	shrubs	SH R AH B Z	337
+1756	shrug	SH R AH G	330
+1757	shunned	SH AH N D	311
+1758	shut	SH AH T	478
+1759	sick	S IH K	488
+1760	side	S AY D	550
+1761	sides	S AY D Z	473
+1762	siege	S IY JH	393
+1763	sign	S AY N	508
+1764	signed	S AY N D	485
+1765	signs	S AY N Z	471
+1766	silk	S IH L K	411
+1767	since	S IH N S	575
+1768	sing	S IH NG	454
+1769	sings	S IH NG Z	389
+1770	sink	S IH NG K	421
+1771	sinks	S IH NG K S	347
+1772	sins	S IH N Z	404
+1773	sit	S IH T	490
+1774	sites	S AY T S	474
+1775	sits	S IH T S	418
+1776	six	S IH K S	529
+1777	size	S AY Z	513
+1778	sized	S AY Z D	427
+1779	skate	S K EY T	374
+1780	sketch	S K EH CH	404
+1781	skew	S K Y UW	301
+1782	skewed	S K Y UW D	324
+1783	ski	S K IY	413
+1784	skies	S K AY Z	391
+1785	skill	S K IH L	442
+1786	skilled	S K IH L D	413
+1787	skills	S K IH L Z	477
+1788	skin	S K IH N	491
+1789	skinned	S K IH N D	354
+1790	skins	S K IH N Z	379
+1791	skip	S K IH P	421
+1792	skipped	S K IH P T	366
+1793	skirt	S K ER T	396
+1794	skirts	S K ER T S	357
+1795	skull	S K AH L	409
+1796	skunk	S K AH NG K	310
+1797	sky	S K AY	472
+1798	slab	S L AE B	349
+1799	slack	S L AE K	371
+1800	slam	S L AE M	402
+1801	slammed	S L AE M D	362
+1802	slams	S L AE M Z	363
+1803	slang	S L AE NG	355
+1804	slant	S L AE N T	318
+1805	slapped	S L AE P T	367
+1806	slate	S L EY T	382
+1807	slave	S L EY V	431
+1808	slaves	S L EY V Z	419
+1809	sledge	S L EH JH	307
+1810	sleeves	S L IY V Z	370
+1811	slept	S L EH P T	418
+1812	slice	S L AY S	400
+1813	sliced	S L AY S T	357
+1814	slick	S L IH K	371
+1815	slid	S L IH D	355
+1816	slide	S L AY D	430
+1817	slides	S L AY D Z	378
+1818	slim	S L IH M	405
+1819	slime	S L AY M	338
+1820	slipped	S L IH P T	399
+1821	slips	S L IH P S	361
+1822	slopes	S L OW P S	379
+1823	slot	S L AA T	409
+1824	slots	S L AA T S	383
+1825	slow	S L OW	485
+1826	slowed	S L OW D	371
+1827	slows	S L OW Z	339
+1828	sludge	S L AH JH	323
+1829	slug	S L AH G	331
+1830	slump	S L AH M P	336
+1831	smack	S M AE K	364
+1832	smart	S M AA R T	483
+1833	smash	S M AE SH	409
+1834	smashed	S M AE SH T	384
+1835	smear	S M IH R	346
+1836	smelled	S M EH L D	350
+1837	smells	S M EH L Z	404
+1838	smirk	S M ER K	304
+1839	smog	S M AA G	305
+1840	smoke	S M OW K	467
+1841	smoked	S M OW K T	392
+1842	smokes	S M OW K S	345
+1843	smooth	S M UW DH	440
+1844	smug	S M AH G	331
+1845	snack	S N AE K	390
+1846	snacks	S N AE K S	386
+1847	snag	S N AE G	327
+1848	snail	S N EY L	367
+1849	snake	S N EY K	423
+1850	snakes	S N EY K S	386
+1851	snap	S N AE P	421
+1852	snapped	S N AE P T	381
+1853	snaps	S N AE P S	366
+1854	snare	S N EH R	325
+1855	snatch	S N AE CH	353
+1856	sneak	S N IY K	399
+1857	sneeze	S N IY Z	319
+1858	sniff	S N IH F	344
+1859	snoop	S N UW P	340
+1860	snout	S N AW T	308
+1861	snow	S N OW	466
+1862	snuff	S N AH F	315
+1863	soaked	S OW K T	366
+1864	soap	S OW P	418
+1865	sobs	S AA B Z	318
+1866	socks	S AA K S	403
+1867	soil	S OY L	442
+1868	soils	S OY L Z	357
+1869	sold	S OW L D	497
+1870	solve	S AA L V	442
+1871	solved	S AA L V D	408
+1872	solves	S AA L V Z	329
+1873	some	S AH M	620
+1874	son	S AH N	528
+1875	song	S AO NG	526
+1876	songs	S AO NG Z	484
+1877	sons	S AH N Z	450
+1878	soon	S UW N	532
+1879	sort	S AO R T	500
+1880	sorts	S AO R T S	421
+1881	sought	S AO T	449
+1882	soul	S OW L	481
+1883	souls	S OW L Z	421
+1884	sound	S AW N D	515
+1885	soup	S UW P	415
+1886	source	S AO R S	515
+1887	south	S AW TH	540
+1888	spa	S P AA	396
+1889	space	S P EY S	523
+1890	spaced	S P EY S T	344
+1891	spades	S P EY D Z	314
+1892	spam	S P AE M	405
+1893	span	S P AE N	407
+1894	spank	S P AE NG K	308
+1895	spans	S P AE N Z	348
+1896	spare	S P EH R	428
+1897	spared	S P EH R D	364
+1898	spark	S P AA R K	399
+1899	sparked	S P AA R K T	355
+1900	sparks	S P AA R K S	376
+1901	sparse	S P AA R S	336
+1902	spawned	S P AO N D	345
+1903	speak	S P IY K	503
+1904	speaks	S P IY K S	443
+1905	spear	S P IH R	370
+1906	spears	S P IH R Z	366
+1907	speech	S P IY CH	485
+1908	speed	S P IY D	500
+1909	speeds	S P IY D Z	405
+1910	spell	S P EH L	437
+1911	spells	S P EH L Z	382
+1912	spend	S P EH N D	497
+1913	spent	S P EH N T	502
+1914	sphere	S F IH R	391
+1915	spheres	S F IH R Z	341
+1916	spice	S P AY S	394
+1917	spies	S P AY Z	370
+1918	spike	S P AY K	396
+1919	spikes	S P AY K S	353
+1920	spill	S P IH L	384
+1921	spilled	S P IH L D	363
+1922	spin	S P IH N	438
+1923	spit	S P IH T	385
+1924	spite	S P AY T	404
+1925	splash	S P L AE SH	385
+1926	spleen	S P L IY N	314
+1927	split	S P L IH T	465
+1928	splits	S P L IH T S	350
+1929	spoil	S P OY L	381
+1930	spoiled	S P OY L D	381
+1931	spoke	S P OW K	461
+1932	sponge	S P AH N JH	359
+1933	spoof	S P UW F	310
+1934	spooked	S P UW K T	306
+1935	spoon	S P UW N	388
+1936	spoons	S P UW N Z	328
+1937	sport	S P AO R T	473
+1938	sports	S P AO R T S	494
+1939	spot	S P AA T	489
+1940	spots	S P AA T S	433
+1941	spouse	S P AW S	395
+1942	sprang	S P R AE NG	312
+1943	spray	S P R EY	418
+1944	sprayed	S P R EY D	349
+1945	spread	S P R EH D	481
+1946	spreads	S P R EH D Z	369
+1947	spree	S P R IY	356
+1948	sprint	S P R IH N T	396
+1949	sprite	S P R AY T	319
+1950	sprout	S P R AW T	311
+1951	sprouts	S P R AW T S	323
+1952	spruce	S P R UW S	339
+1953	sprung	S P R AH NG	341
+1954	spun	S P AH N	367
+1955	spur	S P ER	366
+1956	spurs	S P ER Z	400
+1957	spy	S P AY	424
+1958	squad	S K W AA D	467
+1959	squads	S K W AA D Z	354
+1960	square	S K W EH R	484
+1961	squares	S K W EH R Z	373
+1962	squash	S K W AA SH	363
+1963	squat	S K W AA T	348
+1964	squats	S K W AA T S	328
+1965	squeeze	S K W IY Z	394
+1966	squid	S K W IH D	344
+1967	squirt	S K W ER T	322
+1968	stab	S T AE B	378
+1969	stabbed	S T AE B D	390
+1970	stack	S T AE K	405
+1971	stacked	S T AE K T	363
+1972	staff	S T AE F	508
+1973	staffed	S T AE F T	335
+1974	stage	S T EY JH	510
+1975	staged	S T EY JH D	383
+1976	stained	S T EY N D	379
+1977	stains	S T EY N Z	346
+1978	stairs	S T EH R Z	414
+1979	stakes	S T EY K S	402
+1980	stall	S T AO L	379
+1981	stalls	S T AO L Z	351
+1982	stamp	S T AE M P	411
+1983	stamped	S T AE M P T	358
+1984	stamps	S T AE M P S	391
+1985	stance	S T AE N S	405
+1986	stand	S T AE N D	514
+1987	stands	S T AE N D Z	461
+1988	star	S T AA R	519
+1989	stare	S T EH R	391
+1990	stared	S T EH R D	360
+1991	stark	S T AA R K	401
+1992	stars	S T AA R Z	486
+1993	start	S T AA R T	556
+1994	starts	S T AA R T S	483
+1995	starved	S T AA R V D	347
+1996	stash	S T AE SH	354
+1997	state	S T EY T	578
+1998	states	S T EY T S	552
+1999	staunch	S T AO N CH	320
+2000	stay	S T EY	533
+2001	stayed	S T EY D	453
+2002	stays	S T EY Z	426
+2003	steals	S T IY L Z	372
+2004	stealth	S T EH L TH	353
+2005	steam	S T IY M	452
+2006	steamed	S T IY M D	334
+2007	steel	S T IY L	471
+2008	stem	S T EH M	430
+2009	stems	S T EH M Z	383
+2010	stench	S T EH N CH	311
+2011	step	S T EH P	513
+2012	stepped	S T EH P T	420
+2013	steps	S T EH P S	473
+2014	stew	S T UW	348
+2015	stick	S T IH K	476
+2016	sticks	S T IH K S	414
+2017	stiff	S T IH F	390
+2018	still	S T IH L	592
+2019	sting	S T IH NG	380
+2020	stink	S T IH NG K	346
+2021	stint	S T IH N T	361
+2022	stir	S T ER	396
+2023	stirred	S T ER D	347
+2024	stock	S T AA K	493
+2025	stocks	S T AA K S	428
+2026	stoked	S T OW K T	344
+2027	stomp	S T AA M P	325
+2028	stood	S T UH D	457
+2029	stool	S T UW L	352
+2030	stop	S T AA P	552
+2031	stopped	S T AA P T	484
+2032	stops	S T AA P S	440
+2033	store	S T AO R	502
+2034	stored	S T AO R D	418
+2035	stores	S T AO R Z	463
+2036	storm	S T AO R M	466
+2037	storms	S T AO R M Z	394
+2038	stout	S T AW T	345
+2039	stoves	S T OW V Z	302
+2040	strain	S T R EY N	415
+2041	strains	S T R EY N Z	372
+2042	strait	S T R EY T	360
+2043	strand	S T R AE N D	368
+2044	strange	S T R EY N JH	464
+2045	strap	S T R AE P	379
+2046	stray	S T R EY	374
+2047	streak	S T R IY K	406
+2048	stream	S T R IY M	462
+2049	streams	S T R IY M Z	412
+2050	street	S T R IY T	528
+2051	streets	S T R IY T S	466
+2052	stress	S T R EH S	473
+2053	stretch	S T R EH CH	435
+2054	strewn	S T R UW N	308
+2055	strict	S T R IH K T	423
+2056	strides	S T R AY D Z	331
+2057	strife	S T R AY F	340
+2058	strike	S T R AY K	466
+2059	strikes	S T R AY K S	425
+2060	strings	S T R IH NG Z	404
+2061	strip	S T R IH P	436
+2062	striped	S T R AY P T	354
+2063	stripes	S T R AY P S	376
+2064	strips	S T R IH P S	386
+2065	strive	S T R AY V	372
+2066	stroke	S T R OW K	427
+2067	strokes	S T R OW K S	375
+2068	stroll	S T R OW L	354
+2069	struck	S T R AH K	442
+2070	stuck	S T AH K	468
+2071	stud	S T AH D	374
+2072	studs	S T AH D Z	334
+2073	stuff	S T AH F	514
+2074	stuffed	S T AH F T	396
+2075	stump	S T AH M P	345
+2076	stunned	S T AH N D	368
+2077	stunt	S T AH N T	386
+2078	stunts	S T AH N T S	335
+2079	styled	S T AY L D	363
+2080	styles	S T AY L Z	438
+2081	sub	S AH B	466
+2082	subs	S AH B Z	370
+2083	such	S AH CH	584
+2084	suck	S AH K	442
+2085	sucked	S AH K T	386
+2086	sucks	S AH K S	438
+2087	sued	S UW D	390
+2088	suede	S W EY D	325
+2089	suit	S UW T	470
+2090	suits	S UW T S	425
+2091	summed	S AH M D	357
+2092	sums	S AH M Z	390
+2093	sure	SH UH R	567
+2094	surf	S ER F	386
+2095	surge	S ER JH	382
+2096	swam	S W AE M	334
+2097	swap	S W AA P	394
+2098	swarm	S W AO R M	344
+2099	swat	S W AA T	346
+2100	sway	S W EY	365
+2101	swear	S W EH R	451
+2102	sweat	S W EH T	414
+2103	sweeps	S W IY P S	334
+2104	sweet	S W IY T	491
+2105	sweets	S W IY T S	362
+2106	swell	S W EH L	364
+2107	swept	S W EH P T	394
+2108	swift	S W IH F T	415
+2109	swims	S W IH M Z	301
+2110	swine	S W AY N	346
+2111	swings	S W IH NG Z	366
+2112	swipe	S W AY P	358
+2113	swirl	S W ER L	316
+2114	sword	S AO R D	437
+2115	swords	S AO R D Z	376
+2116	swore	S W AO R	353
+2117	sworn	S W AO R N	390
+2118	swung	S W AH NG	347
+2119	tab	T AE B	396
+2120	tabs	T AE B Z	361
+2121	tag	T AE G	444
+2122	tagged	T AE G D	382
+2123	tags	T AE G Z	382
+2124	take	T EY K	592
+2125	takes	T EY K S	518
+2126	tales	T EY L Z	410
+2127	talk	T AO K	542
+2128	talked	T AO K T	462
+2129	talks	T AO K S	461
+2130	tall	T AO L	452
+2131	tank	T AE NG K	457
+2132	tanks	T AE NG K S	427
+2133	tape	T EY P	444
+2134	tapes	T EY P S	382
+2135	tapped	T AE P T	369
+2136	task	T AE S K	465
+2137	tasked	T AE S K T	353
+2138	tasks	T AE S K S	423
+2139	taste	T EY S T	473
+2140	tastes	T EY S T S	408
+2141	taught	T AO T	468
+2142	tax	T AE K S	514
+2143	taxed	T AE K S T	352
+2144	teach	T IY CH	467
+2145	team	T IY M	567
+2146	teams	T IY M Z	497
+2147	teased	T IY Z D	332
+2148	teens	T IY N Z	416
+2149	teeth	T IY TH	458
+2150	tell	T EH L	553
+2151	tells	T EH L Z	478
+2152	tempt	T EH M P T	322
+2153	ten	T EH N	505
+2154	tend	T EH N D	457
+2155	tends	T EH N D Z	412
+2156	tense	T EH N S	395
+2157	tenth	T EH N TH	392
+2158	tents	T EH N T S	360
+2159	term	T ER M	523
+2160	termed	T ER M D	362
+2161	terms	T ER M Z	510
+2162	test	T EH S T	519
+2163	tests	T EH S T S	467
+2164	text	T EH K S T	501
+2165	texts	T EH K S T S	434
+2166	thank	TH AE NG K	548
+2167	thanked	TH AE NG K T	364
+2168	thanks	TH AE NG K S	543
+2169	theft	TH EH F T	413
+2170	their	DH EH R	633
+2171	theirs	DH EH R Z	396
+2172	theme	TH IY M	462
+2173	themed	TH IY M D	394
+2174	themes	TH IY M Z	419
+2175	then	DH EH N	607
+2176	these	DH IY Z	604
+2177	thick	TH IH K	446
+2178	thief	TH IY F	388
+2179	thieves	TH IY V Z	383
+2180	thighs	TH AY Z	367
+2181	thin	TH IH N	447
+2182	thing	TH IH NG	572
+2183	things	TH IH NG Z	574
+2184	think	TH IH NG K	608
+2185	thinks	TH IH NG K S	478
+2186	third	TH ER D	532
+2187	thirds	TH ER D Z	391
+2188	thirst	TH ER S T	364
+2189	this	DH IH S	682
+2190	thorn	TH AO R N	348
+2191	those	DH OW Z	590
+2192	thought	TH AO T	559
+2193	thrash	TH R AE SH	315
+2194	thread	TH R EH D	444
+2195	threads	TH R EH D Z	385
+2196	threat	TH R EH T	460
+2197	threats	TH R EH T S	428
+2198	three	TH R IY	578
+2199	thrift	TH R IH F T	340
+2200	thrill	TH R IH L	372
+2201	thrive	TH R AY V	373
+2202	throat	TH R OW T	430
+2203	throats	TH R OW T S	337
+2204	through	TH R UW	587
+2205	throw	TH R OW	483
+2206	thrown	TH R OW N	440
+2207	throws	TH R OW Z	408
+2208	thrust	TH R AH S T	386
+2209	thug	TH AH G	348
+2210	thugs	TH AH G Z	356
+2211	thumb	TH AH M	401
+2212	thumbs	TH AH M Z	369
+2213	thus	DH AH S	491
+2214	thwart	TH W AO R T	306
+2215	tied	T AY D	447
+2216	tier	T IY R	416
+2217	tiers	T IY R Z	325
+2218	tiles	T AY L Z	371
+2219	till	T IH L	479
+2220	tilt	T IH L T	366
+2221	time	T AY M	629
+2222	timed	T AY M D	362
+2223	times	T AY M Z	556
+2224	tinged	T IH NG D	308
+2225	tint	T IH N T	322
+2226	tip	T IH P	455
+2227	tips	T IH P S	458
+2228	toes	T OW Z	396
+2229	told	T OW L D	554
+2230	toned	T OW N D	348
+2231	tongue	T AH NG	437
+2232	tongues	T AH NG Z	345
+2233	tons	T AH N Z	446
+2234	took	T UH K	551
+2235	tool	T UW L	456
+2236	tools	T UW L Z	459
+2237	topped	T AA P T	392
+2238	tops	T AA P S	407
+2239	torch	T AO R CH	374
+2240	torn	T AO R N	408
+2241	torque	T AO R K	365
+2242	toss	T AO S	391
+2243	tossed	T AO S T	375
+2244	touch	T AH CH	491
+2245	touched	T AH CH T	430
+2246	tough	T AH F	477
+2247	tour	T UH R	499
+2248	toured	T UH R D	340
+2249	town	T AW N	524
+2250	towns	T AW N Z	439
+2251	toys	T OY Z	425
+2252	trace	T R EY S	419
+2253	traced	T R EY S T	380
+2254	track	T R AE K	502
+2255	tracked	T R AE K T	395
+2256	tracks	T R AE K S	445
+2257	trade	T R EY D	512
+2258	trades	T R EY D Z	404
+2259	trail	T R EY L	445
+2260	trails	T R EY L Z	392
+2261	train	T R EY N	496
+2262	trained	T R EY N D	458
+2263	trains	T R EY N Z	427
+2264	traits	T R EY T S	396
+2265	tram	T R AE M	346
+2266	trance	T R AE N S	349
+2267	trap	T R AE P	433
+2268	trapped	T R AE P T	419
+2269	traps	T R AE P S	376
+2270	trash	T R AE SH	442
+2271	treat	T R IY T	475
+2272	treats	T R IY T S	406
+2273	tree	T R IY	485
+2274	trees	T R IY Z	469
+2275	trek	T R EH K	396
+2276	trench	T R EH N CH	370
+2277	trend	T R EH N D	451
+2278	tribe	T R AY B	412
+2279	tribes	T R AY B Z	403
+2280	trick	T R IH K	448
+2281	tricks	T R IH K S	415
+2282	tried	T R AY D	516
+2283	tries	T R AY Z	453
+2284	trim	T R IH M	389
+2285	trimmed	T R IH M D	347
+2286	trip	T R IH P	490
+2287	trips	T R IH P S	423
+2288	troll	T R OW L	373
+2289	trolls	T R OW L Z	362
+2290	troops	T R UW P S	464
+2291	trot	T R AA T	321
+2292	trough	T R AO F	343
+2293	trout	T R AW T	378
+2294	truck	T R AH K	464
+2295	trucks	T R AH K S	420
+2296	trunk	T R AH NG K	403
+2297	trunks	T R AH NG K S	343
+2298	truss	T R AH S	329
+2299	trust	T R AH S T	513
+2300	trusts	T R AH S T S	380
+2301	try	T R AY	550
+2302	tub	T AH B	385
+2303	tubes	T UW B Z	394
+2304	tucked	T AH K T	362
+2305	tufts	T AH F T S	310
+2306	tune	T UW N	427
+2307	tuned	T UW N D	387
+2308	turf	T ER F	376
+2309	turn	T ER N	532
+2310	turned	T ER N D	509
+2311	turns	T ER N Z	476
+2312	tweak	T W IY K	327
+2313	tweed	T W IY D	325
+2314	tweet	T W IY T	417
+2315	tweets	T W IY T S	401
+2316	twelve	T W EH L V	435
+2317	twice	T W AY S	484
+2318	twig	T W IH G	303
+2319	twigs	T W IH G Z	312
+2320	twin	T W IH N	434
+2321	twins	T W IH N Z	415
+2322	twist	T W IH S T	422
+2323	twists	T W IH S T S	350
+2324	type	T AY P	527
+2325	typed	T AY P T	352
+2326	types	T AY P S	485
+2327	ups	AH P S	441
+2328	urged	ER JH D	401
+2329	vague	V EY G	387
+2330	valve	V AE L V	413
+2331	valves	V AE L V Z	359
+2332	van	V AE N	478
+2333	vans	V AE N Z	357
+2334	vast	V AE S T	449
+2335	vaults	V AO L T S	320
+2336	veiled	V EY L D	326
+2337	vein	V EY N	377
+2338	veins	V EY N Z	376
+2339	vent	V EH N T	380
+2340	verb	V ER B	372
+2341	verbs	V ER B Z	344
+2342	verge	V ER JH	367
+2343	verse	V ER S	418
+2344	vets	V EH T S	351
+2345	vibe	V AY B	394
+2346	vibes	V AY B Z	355
+2347	vice	V AY S	471
+2348	view	V Y UW	519
+2349	viewed	V Y UW D	431
+2350	views	V Y UW Z	483
+2351	vile	V AY L	362
+2352	vogue	V OW G	371
+2353	voice	V OY S	507
+2354	voiced	V OY S T	376
+2355	void	V OY D	401
+2356	volt	V OW L T	332
+2357	vote	V OW T	511
+2358	votes	V OW T S	464
+2359	vowed	V AW D	339
+2360	vows	V AW Z	370
+2361	wage	W EY JH	444
+2362	waged	W EY JH D	320
+2363	wait	W EY T	535
+2364	wake	W EY K	476
+2365	walked	W AO K T	467
+2366	walks	W AO K S	432
+2367	wall	W AO L	504
+2368	walls	W AO L Z	462
+2369	wand	W AA N D	347
+2370	war	W AO R	546
+2371	ward	W AO R D	437
+2372	warm	W AO R M	471
+2373	warmth	W AO R M TH	380
+2374	warned	W AO R N D	418
+2375	warns	W AO R N Z	373
+2376	warp	W AO R P	363
+2377	warped	W AO R P T	335
+2378	wars	W AO R Z	459
+2379	wash	W AA SH	446
+2380	washed	W AA SH T	410
+2381	wasp	W AA S P	335
+2382	wasps	W AA S P S	330
+2383	waste	W EY S T	481
+2384	wastes	W EY S T S	336
+2385	watts	W AA T S	379
+2386	wave	W EY V	462
+2387	waved	W EY V D	354
+2388	waves	W EY V Z	437
+2389	wax	W AE K S	392
+2390	ways	W EY Z	506
+2391	wealth	W EH L TH	451
+2392	wear	W EH R	492
+2393	wears	W EH R Z	408
+2394	weave	W IY V	353
+2395	web	W EH B	474
+2396	webs	W EH B Z	308
+2397	wedge	W EH JH	362
+2398	weed	W IY D	427
+2399	week	W IY K	556
+2400	weeks	W IY K S	519
+2401	weights	W EY T S	386
+2402	weird	W IH R D	481
+2403	well	W EH L	603
+2404	wells	W EH L Z	425
+2405	went	W EH N T	550
+2406	wept	W EH P T	324
+2407	west	W EH S T	529
+2408	whole	HH OW L	546
+2409	whom	HH UW M	485
+2410	whose	HH UW Z	507
+2411	wide	W AY D	496
+2412	width	W IH D TH	402
+2413	wife	W AY F	523
+2414	wild	W AY L D	480
+2415	wilt	W IH L T	322
+2416	win	W IH N	539
+2417	wine	W AY N	474
+2418	wing	W IH NG	461
+2419	wings	W IH NG Z	444
+2420	wins	W IH N Z	470
+2421	wiped	W AY P T	386
+2422	wipes	W AY P S	340
+2423	wise	W AY Z	451
+2424	wish	W IH SH	518
+2425	wished	W IH SH T	400
+2426	wives	W AY V Z	408
+2427	woke	W OW K	422
+2428	wolf	W UH L F	435
+2429	wolves	W UH L V Z	401
+2430	womb	W UW M	363
+2431	woods	W UH D Z	445
+2432	woof	W UW F	312
+2433	wool	W UH L	391
+2434	word	W ER D	526
+2435	words	W ER D Z	525
+2436	work	W ER K	596
+2437	worked	W ER K T	516
+2438	works	W ER K S	529
+2439	world	W ER L D	589
+2440	worlds	W ER L D Z	423
+2441	worm	W ER M	377
+2442	worms	W ER M Z	378
+2443	worn	W AO R N	426
+2444	worse	W ER S	489
+2445	worst	W ER S T	493
+2446	worth	W ER TH	516
+2447	would	W UH D	627
+2448	wrap	R AE P	420
+2449	wrapped	R AE P T	415
+2450	wrath	R AE TH	370
+2451	wreck	R EH K	396
+2452	wrecked	R EH K T	362
+2453	wrench	R EH N CH	337
+2454	wrist	R IH S T	401
+2455	wrong	R AO NG	539
+2456	wrongs	R AO NG Z	332
+2457	wrote	R OW T	504
+2458	yacht	Y AA T	382
+2459	yards	Y AA R D Z	451
+2460	yarn	Y AA R N	360
+2461	year	Y IH R	596
+2462	yeast	Y IY S T	367
+2463	yelled	Y EH L D	376
+2464	yelp	Y EH L P	325
+2465	yen	Y EH N	373
+2466	yes	Y EH S	550
+2467	yet	Y EH T	554
+2468	yields	Y IY L D Z	389
+2469	yikes	Y AY K S	344
+2470	young	Y AH NG	543
+2471	youth	Y UW TH	475
+2472	zinc	Z IH NG K	365
+2473	zip	Z IH P	387
+2474	zone	Z OW N	472
+2475	zones	Z OW N Z	412
+2476	zoom	Z UW M	383
+2477	launch	L AO N CH	469
+2478	plain	P L EY N	443
+2479	light	L AY T	533
+2480	guard	G AA R D	473
+2481	strong	S T R AO NG	522
+2482	stone	S T OW N	480
+2483	fresh	F R EH SH	483
+2484	glass	G L AE S	485
+2485	jump	JH AH M P	469
+2486	north	N AO R TH	534
+2487	drum	D R AH M	411
+2488	sleep	S L IY P	505
+2489	church	CH ER CH	516
+2490	ground	G R AW N D	515
+2491	switch	S W IH CH	460
+2492	dusk	D AH S K	344
+2493	coast	K OW S T	487
+2494	shield	SH IY L D	430
+2495	smile	S M AY L	464
+2496	truth	T R UW TH	505
+2497	gift	G IH F T	478
+2498	blank	B L AE NG K	414
+2499	halt	HH AO L T	393
