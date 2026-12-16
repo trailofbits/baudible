@@ -145,9 +145,47 @@ def test_short_writes() -> None:
 
     class ShortTextWriter(StringIO):
         def write(self, data: str) -> int:
-            return int(data != "\n")
+            return 0 if data == "\n" else len(data)
 
     with pytest.raises(OSError):
         b.decode_stream(StringIO(b.encode(b"data")), ShortWriter())
     with pytest.raises(OSError):
         b.encode_stream(BytesIO(), ShortTextWriter())
+
+
+def test_stats_breakdown() -> None:
+    result = run("stats", "--ecc", "strong", data=bytes(32))
+    assert result.stdout.decode().splitlines() == [
+        "mode strong",
+        "original bytes 32",
+        "padding bytes 3",
+        "data words 25",
+        "trailer words 5",
+        "frames 2",
+        "parity words 16",
+        "control words 5",
+        "total words 51",
+        "estimated syllables 51",
+        "effective bits per spoken word 5.0196",
+        "efficiency vs 11.2 bits per data word 44.82%",
+        "estimated duration 14.57 s at 3.5 words/s",
+    ]
+
+
+def test_atomic_no_clobber_race(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    from baudible.cli import main
+
+    target = tmp_path / "output"
+    source = tmp_path / "input"
+    source.write_bytes(b"original")
+    real_link = os.link
+
+    def create_first(staged: str, name: Path) -> None:
+        name.write_bytes(b"another writer")
+        real_link(staged, name)
+
+    monkeypatch.setattr(os, "link", create_first)
+    monkeypatch.setattr(sys, "argv", ["baudible", "encode", str(source), "-o", str(target)])
+    assert main() == 1
+    assert target.read_bytes() == b"another writer"
+    assert set(tmp_path.iterdir()) == {source, target}

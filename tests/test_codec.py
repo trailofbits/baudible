@@ -179,3 +179,29 @@ def test_partial_streams_and_late_failure() -> None:
     with pytest.raises(b.ChecksumError):
         b.decode_stream(ShortText(" ".join(words)), sink)
     assert sink.getvalue() == b""
+
+
+@pytest.mark.parametrize(("mode", "r"), list(zip(MODES, PARITY, strict=True)))
+def test_checksum_after_valid_codeword_replacement(mode: str, r: int) -> None:
+    first = b.encode(bytes(80), ecc=mode).split()
+    second = b.encode(bytes(range(80)), ecc=mode).split()
+    altered = first[: 23 + r] + second[23 + r :]
+    with pytest.raises(b.ChecksumError):
+        b.decode(" ".join(altered))
+
+
+def test_whole_cycle_loss_and_duplication() -> None:
+    message = b.encode(bytes(range(256)) * 3, ecc="light").split()
+    boundary = 2 + 16 * 23
+    for altered in (message[:2] + message[boundary:], message[:boundary] + message[2:]):
+        with pytest.raises(b.ChecksumError):
+            b.decode(" ".join(altered))
+
+
+def test_block_boundary_after_repair() -> None:
+    too_large = [1914, 368, 2387, 1058, 1329]
+    frame = b.encode_frame(too_large, 2)
+    frame[-1] = (frame[-1] + 1) % 2477
+    body = " ".join(b.WORDS[v] for v in frame)
+    with pytest.raises(b.FormatError, match="56 bits"):
+        b.decode(f"launch light stone {body} halt")
