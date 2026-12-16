@@ -1,6 +1,8 @@
 # Data credits and redistribution
 
-Baudible contributors license the original code and documentation under the MIT license.
+Baudible's original code and documentation use the
+[GNU Affero General Public License, version 3 only](../LICENSE) (`AGPL-3.0-only`).
+
 The v1 list, pronunciation and frequency records, and selection data are adaptations
 distributed under [CC BY-SA 4.0](CC-BY-SA-4.0.txt). Retain the CMUdict notice too.
 We filter, normalize, join, rank, and reorder entries from these sources.

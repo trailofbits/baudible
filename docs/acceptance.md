@@ -2,7 +2,7 @@
 
 Tested on December 16, 2026, on macOS 27.2.1 arm64. The wheel
 `baudible-1.0.0-py3-none-any.whl` has SHA-256
-`cec414acd3afac3314faa513460171d32b3ffb233973945b6a5759db809401b3`.
+`cea916346da6a927721fe84e04fedb4bdc9d128709a0992d841ffcb1f120b699`.
 Its metadata declares Python ≥3.10 and no runtime dependencies.
 The wheel contains the frozen vocabulary, type marker, code, and licenses.
 The source distribution also contains the comparison and generation scripts,
@@ -77,20 +77,20 @@ operations. These numbers measure software performance only.
 
 | Mode | 3.10 encode | 3.10 decode | 3.13 encode | 3.13 decode |
 | --- | ---: | ---: | ---: | ---: |
-| none | 0.323 | 0.584 | 0.313 | 0.530 |
-| light | 0.424 | 0.725 | 0.421 | 0.695 |
-| medium | 0.510 | 0.839 | 0.520 | 0.860 |
-| strong | 0.703 | 1.087 | 0.727 | 1.069 |
+| none | 0.295 | 0.546 | 0.297 | 0.528 |
+| light | 0.396 | 0.698 | 0.410 | 0.644 |
+| medium | 0.507 | 0.794 | 0.491 | 0.761 |
+| strong | 0.660 | 1.013 | 0.683 | 1.006 |
 
 Each environment also decoded two independently damaged light transcripts.
 At frame 0, word 0, we substituted *act* in one and marked *blank* in the
-other. The reports restored *snout* on 3.10 and *drift* on 3.13.
+other. The reports restored *hook* on 3.10 and *boost* on 3.13.
 All twelve outputs matched their inputs by both `cmp` and SHA-256.
 
 | Python | Input and all six outputs, SHA-256 |
 | --- | --- |
-| 3.10.20 | `617f1d5402843d9336c07f8000036ed67dcc0fc6c79d494d9862e8d7ea85670e` |
-| 3.13.13 | `e0a05478c6c9aee945243f3c1405c2934f1f644ced15fc0d56d6819ee4471578` |
+| 3.10.20 | `ceebd8357aab81d1a4b51770fff0f2b4d94091226006f4ab276b763fc9a7c699` |
+| 3.13.13 | `90c57b8b6d6df14c19bf5befdc4857f016ed7b45edf76a47465d94852623e792` |
 
 No timed human trials, accent study, or recognition evaluation was performed.
 See the [follow-up experiment designs](experiments.md).

@@ -402,6 +402,13 @@ pytest -q
 ```
 
 See [wheel validation and timings](docs/acceptance.md) and [proposed human
-trials](docs/experiments.md). The original code is [MIT licensed](LICENSE). The vocabulary and its
-records have [separate redistribution and attribution terms](licenses/DATA.md).
-The runtime has no third-party dependencies.
+trials](docs/experiments.md). The runtime has no third-party dependencies.
+
+## License
+
+Copyright © 2026 Baudible contributors.
+
+Baudible's original code and documentation are licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+The vocabulary, pronunciation and frequency records, and source datasets have
+[separate redistribution and attribution terms](licenses/DATA.md).
